@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pepe&#x27;s Barbacoa #4 - Bandera Rd. · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Archivo:wght@400;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Archivo:wght@400;700;800&display=swap"></noscript>
+<style>
+
+:root{--kraft:#EFE6D2;--tinta:#161411;--sello:#A61E17;--gris:#4A443B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--kraft);color:var(--tinta);line-height:1.55}
+a{color:inherit}
+.cabecera{border-bottom:4px double var(--tinta);margin:0 16px;padding:22px 0 12px;text-align:center}
+.cabecera .fecha{display:flex;justify-content:space-between;font-size:13px;border-bottom:1px solid var(--tinta);padding-bottom:6px;text-transform:uppercase;letter-spacing:1px;gap:8px;flex-wrap:wrap}
+.cabecera h1{font-family:'Old Standard TT',Georgia,serif;font-size:46px;line-height:1;margin:14px 0 6px}
+.cabecera p{font-family:'Old Standard TT',Georgia,serif;font-style:italic}
+.portada{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding:20px 16px;max-width:960px;margin:0 auto}
+.titular{font-family:'Old Standard TT',Georgia,serif;font-size:30px;line-height:1.15;font-weight:700}
+.col p{margin-top:10px}
+.sello{display:inline-block;transform:rotate(-6deg);border:4px solid var(--sello);color:var(--sello);font-weight:800;text-transform:uppercase;padding:10px 14px;letter-spacing:2px;margin:12px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;font-weight:700;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid var(--tinta);background:transparent;color:var(--tinta);cursor:pointer}
+.btn.negro{background:var(--tinta);color:var(--kraft)}
+.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+section{padding:22px 16px;max-width:960px;margin:0 auto;border-top:1px solid var(--tinta)}
+h2{font-family:'Old Standard TT',Georgia,serif;font-size:28px}
+.nota{font-size:14px;color:var(--gris);margin:4px 0 14px}
+.clasificados{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.aviso{border:2px solid var(--tinta);padding:14px;background:#F8F2E4}
+.aviso h3{font-family:'Old Standard TT',serif;font-size:20px}
+.aviso label{display:flex;gap:10px;align-items:center;margin-top:10px;font-weight:700}
+.aviso input{width:22px;height:22px;accent-color:var(--sello)}
+footer.pie{background:var(--tinta);color:#E6DCC6;padding:26px 16px 100px;font-size:14px;display:grid;gap:4px;text-align:center}
+footer.pie strong{color:#fff}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<header class="cabecera">
+  <div class="fecha"><span>San Antonio, Texas</span><span>Edición de domingo</span></div>
+  <h1>Pepe's Barbacoa #4</h1>
+  <p>Bandera Road · barbacoa, tacos y tamales</p>
+</header>
+<div class="portada">
+  <div class="col">
+    <div class="titular">Barbacoa para la mesa del domingo, apartada desde la noche anterior</div>
+    <p>Avisa qué vas a llevar y pasa por tu orden sin quedarte sin barbacoa.</p>
+    <div class="fila"><a class="btn negro" href="#apartar">Apartar mi orden</a><a class="btn" href="tel:+12104381664">Llamar</a></div>
+  </div>
+  <div class="col">
+    <span class="sello">Solo efectivo</span>
+    <p>Google Maps indica que el local recibe solo efectivo y abre a las 7 AM el domingo.</p>
+    <p><b>★ 4.8 en Google · 203 reseñas.</b> El dueño responde personalmente las reseñas.</p>
+  </div>
+</div>
+<section id="apartar">
+  <h2>Clasificados de la casa</h2>
+  <p class="nota">Lo que mencionan sus clientes en reseñas públicas.</p>
+  <div class="clasificados">
+    <div class="aviso"><h3>Tacos de barbacoa</h3>El plato que más mencionan sus reseñas.<label><input type="checkbox" value="tacos de barbacoa">Lo quiero</label></div>
+    <div class="aviso"><h3>Tamales</h3>Para acompañar o llevar a la familia.<label><input type="checkbox" value="tamales">Los quiero</label></div>
+    <div class="aviso"><h3>Pico de gallo</h3>Para acompañar tu orden.<label><input type="checkbox" value="pico de gallo">Lo quiero</label></div>
+  </div>
+  <div class="fila"><a class="btn negro" href="#" onclick="return enviar()">Enviar por WhatsApp</a></div>
+</section>
+<section>
+  <h2>Cómo llegar</h2>
+  <p>1727 Bandera Rd, San Antonio, TX 78228. Abre sábado y domingo, 7:00 AM – 2:00 PM (Google Maps, 13-dic-2026).</p>
+  <div class="fila"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=1727+Bandera+Rd%2C+San+Antonio%2C+TX+78228">Abrir en el mapa</a></div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Pepe&#x27;s Barbacoa #4 - Bandera Rd.. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Pepe\'s Barbacoa, quiero apartar una orden.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 210-438-1664.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+function enviar(){const s=[...document.querySelectorAll('.aviso input:checked')].map(i=>i.value);if(!s.length){toast('Marca al menos un plato.');return false}return wa('Hola Pepe\'s Barbacoa, quiero apartar: '+s.join(', ')+'. Pago en efectivo al recoger.')}
+</script>
+</body>
+</html>

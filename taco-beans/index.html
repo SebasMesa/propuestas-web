@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Taco Beans · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Karla:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Karla:wght@400;600;800&display=swap"></noscript>
+<style>
+:root{--amarillo:#FFD23F;--rosa:#C4166A;--azul:#1B3A8C;--negro:#111;--hueso:#FFFBEF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Karla,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--hueso);color:var(--negro);line-height:1.5}
+a{color:inherit}
+header{background:var(--negro);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+header .mini{font-family:Bungee,Impact,sans-serif;font-size:16px;color:var(--amarillo)}
+header a{font-weight:800;font-size:14px;text-decoration:none}
+.fachada{background:var(--amarillo);padding:28px 18px 0;position:relative;overflow:hidden}
+.letrero{background:var(--azul);color:#fff;border:4px solid var(--negro);border-radius:10px;padding:14px 12px;text-align:center;transform:rotate(-1.5deg);box-shadow:6px 6px 0 var(--rosa)}
+.letrero small{display:block;font-weight:800;letter-spacing:4px;font-size:12px;color:var(--amarillo)}
+.letrero h1{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:44px;line-height:1}
+.fachada p{font-size:18px;font-weight:600;margin:22px 0 16px}
+.puerta{display:flex;gap:10px;flex-wrap:wrap;padding-bottom:26px}
+.btn{display:inline-block;padding:14px 18px;font-weight:800;text-decoration:none;border:3px solid var(--negro);border-radius:10px;font-size:16px;background:#fff;color:var(--negro);cursor:pointer}
+.btn.wa{background:#25D366;color:#063b1d}
+.btn.rosa{background:var(--rosa);color:#fff}
+.acera{height:18px;background:repeating-linear-gradient(90deg,#c9c3b4 0 60px,#b8b2a3 60px 62px)}
+section{padding:32px 16px;max-width:980px;margin:0 auto}
+h2{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:30px;line-height:1.05}
+h2 span{color:var(--rosa)}
+.sub{font-size:15px;color:#555;margin:4px 0 18px}
+.top{background:var(--rosa);color:#fff;border:3px solid var(--negro);border-radius:14px;padding:18px;margin-bottom:16px}
+.top h3{font-family:Bungee,sans-serif;font-weight:400;font-size:22px}
+.top p{margin:6px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:#fff;border:3px solid var(--negro);border-radius:12px;padding:14px}
+.tile b{display:block;font-size:16px;line-height:1.2}
+.tile small{display:block;color:#666;font-size:13px;margin-top:4px}
+.tile.am{background:var(--amarillo)}
+.tile.az{background:var(--azul);color:#fff}.tile.az small{color:#cdd7f5}
+.quotes{display:grid;gap:10px}
+.q{background:#fff;border-left:8px solid var(--amarillo);border-radius:10px;padding:14px 16px;font-size:15px}
+.q span{display:block;font-size:12px;color:#666;margin-top:4px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.card{background:#fff;border:3px solid var(--negro);border-radius:14px;padding:18px}
+.card h3{font-family:Bungee,sans-serif;font-weight:400;font-size:18px;margin-bottom:8px}
+.aviso{font-size:13px;background:var(--hueso);border:2px dashed #bbb;border-radius:8px;padding:8px 10px;margin-top:10px}
+footer{background:var(--negro);color:#ccc;text-align:center;padding:26px 16px 96px;font-size:14px}
+footer strong{display:block;color:var(--amarillo);margin-bottom:6px}
+.flotante{position:fixed;right:16px;bottom:16px;background:#25D366;color:#063b1d;border:3px solid var(--negro);border-radius:12px;padding:12px 16px;font-weight:800;text-decoration:none;z-index:9}
+#toast{position:fixed;left:16px;right:16px;bottom:80px;background:var(--negro);color:#fff;padding:14px;border-radius:12px;font-size:14px;display:none;z-index:10}
+@media(min-width:760px){.fachada{padding:50px 40px 0}.letrero{max-width:620px}.letrero h1{font-size:72px}}
+
+/* Ajustes de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><span class="mini">TAQUERÍA</span><a href="tel:+17188802550">(718) 880-2550</a></header>
+
+<div class="fachada">
+  <div class="letrero"><small>TAQUERÍA</small><h1>TACO BEANS</h1></div>
+  <p>Tacos de birria, tortas y alambres en Ozone Park. Mira el menú y pide por WhatsApp para recoger.</p>
+  <div class="puerta">
+    <a class="btn wa" href="#" onclick="return wa('Hola Taco Beans, quiero hacer un pedido para recoger.')">Pedir por WhatsApp</a>
+    <a class="btn" href="#menu">Ver menú</a>
+  </div>
+</div>
+<div class="acera"></div>
+
+<section id="menu">
+  <div class="top">
+    <h3>Tacos de birria</h3>
+    <p>Los más nombrados en las reseñas de Google.</p>
+    <a class="btn" href="#" onclick="return wa('Hola Taco Beans, quiero tacos de birria para recoger. Cantidad: __')">Pedir birria</a>
+  </div>
+  <h2>El <span>menú</span></h2>
+  <p class="sub">Pregunta por precios al hacer tu pedido.</p>
+  <div class="grid">
+    <div class="tile am"><b>Tacos al pastor</b></div>
+    <div class="tile"><b>Tacos de tinga de pollo</b></div>
+    <div class="tile"><b>Tacos de camarón</b></div>
+    <div class="tile az"><b>Alambre de pollo</b></div>
+    <div class="tile"><b>Torta de chorizo</b></div>
+    <div class="tile"><b>Torta de pollo</b></div>
+    <div class="tile am"><b>Cemitas</b></div>
+    <div class="tile"><b>Burrito de pollo</b></div>
+    <div class="tile"><b>Chimichangas</b></div>
+    <div class="tile"><b>Gorditas</b></div>
+    <div class="tile az"><b>Tamales</b></div>
+    <div class="tile"><b>Empanadas de pollo</b></div>
+    <div class="tile"><b>Elote</b></div>
+    <div class="tile"><b>Quesadillas · Tostadas · Nachos</b></div>
+  </div>
+</section>
+
+<section>
+  <h2>Lo que dicen <span>los vecinos</span></h2>
+  <p class="sub">★ 4.7 en Google, con 179 reseñas (13-dic-2026).</p>
+  <div class="quotes">
+    <div class="q">Aquí van 2 o 3 reseñas reales elegidas por Taco Beans.<span>Espacio reservado</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="info">
+    <div class="card"><h3>Horario</h3>
+      Lunes a jueves: 11:00 AM – 9:30 PM<br>Viernes y sábado: 11:00 AM – 10:00 PM<br>Domingo: 12:00 PM – 9:30 PM
+      <div class="aviso">Horario según Google Maps (13-dic-2026).</div></div>
+    <div class="card"><h3>Dirección</h3>94-09 101st Ave<br>Ozone Park, NY 11416<br><br>
+      <a class="btn rosa" href="https://www.google.com/maps/search/?api=1&query=94-09+101st+Ave+Ozone+Park+NY+11416">Cómo llegar</a></div>
+  </div>
+</section>
+
+<footer>
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  Demo privada preparada para Taco Beans. No es su sitio oficial.<br>
+  Datos de fuentes públicas consultadas el 13-dic-2026.
+</footer>
+<a class="flotante" href="#" onclick="return wa('Hola Taco Beans, tengo una pregunta.')">WhatsApp</a>
+<div id="toast"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',4200)}
+function wa(m){if(!WA_OK){toast('Demo: aquí irá el WhatsApp de Taco Beans. Mientras tanto, llama al (718) 880-2550.');return false}location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);return false}
+</script>
+</body>
+</html>

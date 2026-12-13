@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Arte Moda Studio · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Space+Grotesk:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Space+Grotesk:wght@400;700&display=swap"></noscript>
+<style>
+
+:root{--blanco:#FFFFFF;--negro:#0D0D0D;--rojo:#C81E28;--gris:#5C5C5C;--linea:#E3E3E3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Space Grotesk',system-ui,sans-serif;background:var(--blanco);color:var(--negro);line-height:1.55}
+a{color:inherit}
+header{padding:20px 18px 40px;max-width:960px;margin:0 auto}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;text-transform:uppercase;letter-spacing:2px;border-bottom:1px solid var(--negro);padding-bottom:10px}
+h1{font-family:Syne,system-ui,sans-serif;font-weight:800;font-size:58px;line-height:.95;margin:36px 0 16px;letter-spacing:-1px}
+h1 span{color:var(--rojo)}
+.lead{max-width:460px;color:var(--gris)}
+.punto{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--rojo);margin-right:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;font-weight:700;text-decoration:none;font-family:inherit;font-size:15px;border:1px solid var(--negro);background:var(--blanco);color:var(--negro);cursor:pointer}
+.btn.n{background:var(--negro);color:var(--blanco)}
+.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+section{padding:34px 18px;max-width:960px;margin:0 auto}
+h2{font-family:Syne,sans-serif;font-weight:800;font-size:34px}
+.nota{font-size:14px;color:var(--gris);margin:4px 0 18px}
+.salas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--linea);border:1px solid var(--linea)}
+.sala{background:var(--blanco);padding:22px;cursor:pointer;display:block;position:relative}
+.sala small{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gris)}
+.sala b{font-family:Syne,sans-serif;font-size:24px;display:block;margin:6px 0}
+.sala input{position:absolute;top:22px;right:22px;width:22px;height:22px;accent-color:var(--rojo)}
+.cuando{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.cuando button{font:inherit;padding:10px 16px;border:1px solid var(--negro);background:var(--blanco);color:var(--negro);cursor:pointer}
+.cuando button[aria-pressed=true]{background:var(--rojo);color:var(--blanco);border-color:var(--rojo)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.info div{border-top:2px solid var(--negro);padding-top:12px}
+footer.pie{border-top:1px solid var(--negro);margin:0 18px;padding:26px 0 100px;font-size:14px;color:var(--gris);display:grid;gap:4px}
+footer.pie strong{color:var(--negro)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><span>Arte Moda Studio</span><span>Barbería · Pilsen, Chicago</span></div>
+  <h1>El corte también es <span>arte</span>.</h1>
+  <p class="lead"><span class="punto" aria-hidden="true"></span>Escoge tu servicio y tu horario. Te confirmamos por mensaje para que llegues directo a la silla.</p>
+  <p style="margin-top:12px;font-weight:700">★ 4.8 en Google · 60 reseñas</p>
+  <div class="fila"><a class="btn n" href="#turno">Pedir turno</a><a class="btn" href="tel:+17738470652">Llamar</a></div>
+</header>
+<section id="turno">
+  <h2>Elige tu sala</h2>
+  <p class="nota">Sus reseñas mencionan cortes para adultos y para niños, y arreglo de barba.</p>
+  <div class="salas">
+    <label class="sala"><small>Sala 01</small><b>Corte</b>Para adultos.<input type="checkbox" value="corte" checked></label>
+    <label class="sala"><small>Sala 02</small><b>Niños</b>Corte para los más pequeños.<input type="checkbox" value="corte para niño"></label>
+    <label class="sala"><small>Sala 03</small><b>Barba</b>Arreglo de barba.<input type="checkbox" value="barba"></label>
+  </div>
+  <div class="cuando" role="group" aria-label="Cuándo"><button type="button" aria-pressed="false">Hoy</button><button type="button" aria-pressed="false">Mañana</button><button type="button" aria-pressed="false">Fin de semana</button></div>
+  <a class="btn n" href="#" onclick="return pedir()">Enviar por WhatsApp</a>
+</section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>2059 W 22nd Pl, Chicago, IL 60608<br><a href="https://www.google.com/maps/search/?api=1&query=2059+W+22nd+Pl%2C+Chicago%2C+IL+60608">Cómo llegar →</a></div>
+    <div><b>Horario</b><br>Lunes 9:00 AM – 7:00 PM<br>Martes 9:00 AM – 6:00 PM<br>Miércoles a viernes 9:00 AM – 7:00 PM<br>Sábado 8:30 AM – 7:00 PM<br>Domingo 9:00 AM – 4:00 PM<br><small>Según Google Maps, 13-dic-2026.</small></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Arte Moda Studio. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Arte Moda Studio, quiero un turno.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 773-847-0652.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+let cu='';document.querySelectorAll('.cuando button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.cuando button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');cu=b.textContent});
+function pedir(){const s=[...document.querySelectorAll('.sala input:checked')].map(i=>i.value);if(!s.length){toast('Elige al menos un servicio.');return false}if(!cu){toast('Elige cuándo te queda.');return false}return wa('Hola Arte Moda Studio, quiero turno para '+s.join(' y ')+', '+cu.toLowerCase()+'.')}
+</script>
+</body>
+</html>

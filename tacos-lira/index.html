@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tacos Lira San Antonio · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&family=DM+Sans:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&family=DM+Sans:wght@400;700&display=swap"></noscript>
+<style>
+
+:root{--menta:#D9F7F2;--teal:#006D77;--lima:#C6F432;--negro:#111;--blanco:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--blanco);color:var(--negro);line-height:1.55}
+a{color:inherit}
+header{background:var(--teal);color:#fff;padding:26px 18px 34px;border-bottom:6px solid var(--negro)}
+.logo{font-family:Righteous,Impact,sans-serif;font-size:42px;line-height:1}
+.logo span{background:var(--lima);color:var(--negro);padding:0 8px;border-radius:8px}
+h1{font-family:Righteous,Impact,sans-serif;font-weight:400;font-size:32px;line-height:1.15;margin:18px 0 10px;max-width:600px}
+header p{max-width:480px;color:#E6F4F5}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-family:inherit;font-size:16px;border:3px solid var(--negro);background:var(--blanco);color:var(--negro);cursor:pointer;box-shadow:4px 4px 0 var(--negro)}
+.btn.lima{background:var(--lima)}
+.fila{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+section{padding:28px 18px;max-width:900px;margin:0 auto}
+h2{font-family:Righteous,Impact,sans-serif;font-weight:400;font-size:30px}
+.nota{font-size:14px;color:#3d4a4c;margin:4px 0 16px}
+.pasos{display:grid;gap:12px;counter-reset:p}
+.paso{background:var(--menta);border:3px solid var(--negro);border-radius:16px;padding:16px 16px 16px 64px;position:relative}
+.paso:before{counter-increment:p;content:counter(p);position:absolute;left:14px;top:14px;width:36px;height:36px;border-radius:50%;background:var(--negro);color:var(--lima);font-family:Righteous,sans-serif;display:grid;place-items:center;font-size:18px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.item{border:3px solid var(--negro);border-radius:16px;padding:16px;box-shadow:4px 4px 0 var(--teal)}
+.item h3{font-family:Righteous,sans-serif;font-weight:400;font-size:22px}
+footer.pie{background:var(--negro);color:#E0E0E0;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px;text-align:center}
+footer.pie strong{color:var(--lima)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Tacos <span>Lira</span></div>
+  <h1>Los tacos que se esconden en General McMullen</h1>
+  <p>Estamos dentro de Lovees Salon. Aquí te decimos cómo llegar y qué pedir.</p>
+  <p style="margin-top:10px;font-weight:700">★ 4.3 en Google · 150 reseñas</p>
+  <div class="fila"><a class="btn lima" href="#llegar">Cómo encontrarnos</a><a class="btn" href="tel:+12102539155">Llamar</a></div>
+</header>
+<section id="llegar">
+  <h2>Cómo encontrarnos</h2>
+  <p class="nota">Ubicación y horario según Google Maps (13-dic-2026): martes a domingo, 8:00 AM – 1:00 PM; lunes cerrado.</p>
+  <div class="pasos">
+    <div class="paso"><b>Ve a 422 N General McMullen Dr</b><br>San Antonio, TX 78237.</div>
+    <div class="paso"><b>Busca Lovees Salon</b><br>Tacos Lira está dentro del mismo local.</div>
+    <div class="paso"><b>Pide y llévatelos</b><br>O manda tu pedido antes para que esté listo.</div>
+  </div>
+  <div class="fila"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=422+N+General+McMullen+Dr%2C+San+Antonio%2C+TX+78237">Abrir en el mapa</a></div>
+</section>
+<section>
+  <h2>Qué pedir</h2>
+  <p class="nota">Lo que mencionan reseñas públicas.</p>
+  <div class="menu">
+    <div class="item"><h3>Tacos</h3>Los de la casa.</div>
+    <div class="item"><h3>Lonches</h3>Para llevar al trabajo.</div>
+    <div class="item"><h3>Salsas</h3>Las mencionan sus clientes en las reseñas.</div>
+  </div>
+  <div class="fila"><a class="btn lima" href="#" onclick="return wa('Hola Tacos Lira, quiero hacer un pedido para recoger.')">Pedir por WhatsApp</a><a class="btn" href="https://www.facebook.com/tacoslirasa/">Ver Facebook</a></div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Tacos Lira San Antonio. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Tacos Lira, quiero hacer un pedido.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 210-253-9155.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+
+</script>
+</body>
+</html>

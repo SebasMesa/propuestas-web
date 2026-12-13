@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Delicias Crucita - Comida Ecuatoriana · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Work+Sans:wght@400;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Work+Sans:wght@400;600&display=swap"></noscript>
+<style>
+
+:root{--amarillo:#FFD100;--azul:#034EA2;--rojo:#C8102E;--papel:#FBF7EE;--tinta:#1B1F2A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Work Sans',system-ui,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.6}
+a{color:inherit}
+.tricolor{height:14px;background:linear-gradient(180deg,var(--amarillo) 0 50%,var(--azul) 50% 75%,var(--rojo) 75%)}
+header{padding:30px 18px 20px;max-width:900px;margin:0 auto}
+.kicker{font-size:13px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--azul)}
+h1{font-family:Fraunces,Georgia,serif;font-size:42px;line-height:1.05;margin:10px 0;font-weight:700}
+h1 span{background:linear-gradient(180deg,transparent 60%,var(--amarillo) 60%)}
+.lead{max-width:540px}
+.montes{height:60px;background:linear-gradient(135deg,transparent 49%,var(--azul) 50%) 0 0/60px 60px repeat-x,linear-gradient(225deg,transparent 49%,var(--azul) 50%) 0 0/60px 60px repeat-x;opacity:.9;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font-weight:600;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer}
+.btn.az{background:var(--azul);color:#fff}
+.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+section{padding:28px 18px;max-width:900px;margin:0 auto}
+h2{font-family:Fraunces,Georgia,serif;font-size:32px}
+.nota{font-size:14px;color:#4a5060;margin:4px 0 16px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{font:inherit;font-weight:600;padding:10px 14px;border-radius:99px;border:2px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--azul);color:#fff}
+.panel{background:#fff;border-radius:18px;padding:8px 18px;border-top:6px solid var(--amarillo)}
+.panel li{list-style:none;padding:12px 0;border-bottom:1px solid #ece6d8;display:flex;justify-content:space-between;gap:10px}
+.panel li:last-child{border:0}
+.panel small{color:#5a6070}
+.aviso{background:#FFF3B0;border-radius:14px;padding:14px 16px;font-size:15px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info div{background:#fff;border-radius:16px;padding:18px}
+footer.pie{background:var(--azul);color:#E7EEFA;text-align:center;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:var(--amarillo)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<div class="tricolor"></div>
+<header>
+  <span class="kicker">Comida ecuatoriana · Chicago</span>
+  <h1>El sabor de casa, <span>en Central Ave</span></h1>
+  <p class="lead">Seco de carne, hornado con mote, guatita y jugos de naranjilla. Mira el menú y pide antes de llegar.</p>
+  <p style="margin-top:10px;font-weight:600">★ 4.5 en Google · 312 reseñas</p>
+  <div class="fila"><a class="btn az" href="#menu">Ver el menú</a><a class="btn" href="tel:+17086697151">Llamar</a></div>
+</header>
+<div class="montes" aria-hidden="true"></div>
+<section id="menu">
+  <h2>Menú</h2>
+  <p class="nota">Platos que aparecen en reseñas y fotos públicas.</p>
+  <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" onclick="tab(0)">Platos</button><button type="button" role="tab" aria-selected="false" onclick="tab(1)">Para picar</button><button type="button" role="tab" aria-selected="false" onclick="tab(2)">Jugos</button><button type="button" role="tab" aria-selected="false" onclick="tab(3)">Postre</button></div>
+  <ul class="panel" role="tabpanel" id="t0" ><li>Seco de carne</li><li>Guatita</li><li>Hornado con mote</li><li>Pescado frito</li></ul><ul class="panel" role="tabpanel" id="t1" hidden><li>Empanadas</li><li>Ceviche</li></ul><ul class="panel" role="tabpanel" id="t2" hidden><li>Mora</li><li>Naranjilla</li><li>Tomate de árbol</li></ul><ul class="panel" role="tabpanel" id="t3" hidden><li>Dulce de higos</li></ul>
+</section>
+<section>
+</section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>3810 N Central Ave, Chicago, IL 60634<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=3810+N+Central+Ave%2C+Chicago%2C+IL+60634">Cómo llegar</a></div>
+    <div><b>Horario</b><br>Martes a viernes 10:30 AM – 9:30 PM<br>Sábado 10:00 AM – 9:30 PM<br>Domingo 11:00 AM – 9:30 PM<br>Lunes cerrado<br><small>Según Google Maps, 13-dic-2026.</small></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Delicias Crucita - Comida Ecuatoriana. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Delicias Crucita, quiero hacer un pedido.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 708-669-7151.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+function tab(n){document.querySelectorAll('[role=tab]').forEach((b,i)=>b.setAttribute('aria-selected',i===n));document.querySelectorAll('[role=tabpanel]').forEach((p,i)=>p.hidden=i!==n)}
+</script>
+</body>
+</html>

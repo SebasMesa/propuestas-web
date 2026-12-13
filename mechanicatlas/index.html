@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mechanicatlas (mecánico) · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=IBM+Plex+Sans:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=IBM+Plex+Sans:wght@400;700&display=swap"></noscript>
+<style>
+
+:root{--acero:#E9EDF1;--grafito:#1E252B;--naranja:#FF7A1A;--azul:#1D4E89;--linea:#C5CED6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--acero);color:var(--grafito);line-height:1.55}
+a{color:inherit}
+header{background:var(--grafito) linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px) 0 0/22px 22px;color:#fff;padding:24px 18px 32px}
+.marca{font-family:Oswald,Impact,sans-serif;font-size:24px;letter-spacing:2px;text-transform:uppercase}
+.marca span{color:var(--naranja)}
+h1{font-family:Oswald,Impact,sans-serif;font-size:44px;line-height:1.05;text-transform:uppercase;margin:22px 0 10px;max-width:640px}
+header p{max-width:520px;color:#D8DEE4}
+.franja{height:12px;background:repeating-linear-gradient(-45deg,var(--naranja) 0 14px,var(--grafito) 14px 28px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:6px;font-weight:700;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid currentColor;background:transparent;cursor:pointer;color:inherit}
+.btn.nar{background:var(--naranja);color:var(--grafito);border-color:var(--naranja)}
+.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+section{padding:28px 18px;max-width:920px;margin:0 auto}
+h2{font-family:Oswald,Impact,sans-serif;font-size:30px;text-transform:uppercase}
+.nota{font-size:14px;color:#4b5661;margin:4px 0 16px}
+.fichas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ficha{background:#fff;border:2px solid var(--linea);border-radius:8px;padding:14px;font-weight:700;position:relative}
+.ficha:before{content:attr(data-n);display:block;font-family:Oswald,sans-serif;color:var(--azul);font-size:14px}
+form{background:#fff;border-radius:10px;border:2px solid var(--grafito);padding:18px;display:grid;gap:14px}
+label{font-weight:700;display:grid;gap:6px}
+input,select{font:inherit;padding:12px;border-radius:6px;border:2px solid var(--linea);background:var(--acero);color:var(--grafito);width:100%}
+fieldset{border:0;display:grid;gap:8px}
+legend{font-weight:700;margin-bottom:6px}
+.sint{display:flex;gap:10px;align-items:center;font-weight:400}
+.sint input{width:22px;height:22px;accent-color:var(--azul)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info div{background:#fff;border-radius:8px;padding:18px;border-left:6px solid var(--naranja)}
+footer.pie{background:var(--grafito);color:#D8DEE4;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px;text-align:center}
+footer.pie strong{color:var(--naranja)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="marca">Mechanic<span>atlas</span></div>
+  <h1>Mecánico de confianza en Orlando, con cita en un mensaje</h1>
+  <p>Cuéntanos qué tiene tu carro y te respondemos con disponibilidad.</p>
+  <p style="margin-top:12px;font-weight:700;color:var(--naranja)">★ 5.0 en Google · 86 reseñas</p>
+  <div class="fila"><a class="btn nar" href="#cita">Pedir revisión</a><a class="btn" href="tel:+17869356933">Llamar</a></div>
+</header>
+<div class="franja" aria-hidden="true"></div>
+<section>
+  <h2>Servicios</h2>
+  <p class="nota">Servicios según la ficha pública del taller en Google Maps.</p>
+  <div class="fichas"><div class="ficha" data-n="01">Diagnóstico</div><div class="ficha" data-n="02">Aire acondicionado</div><div class="ficha" data-n="03">Motor</div><div class="ficha" data-n="04">Suspensión</div><div class="ficha" data-n="05">Cambio de aceite</div><div class="ficha" data-n="06">Sistema eléctrico</div><div class="ficha" data-n="07">Mantenimiento preventivo</div></div>
+</section>
+<section id="cita">
+  <h2>Pide tu revisión</h2>
+  <form onsubmit="return enviar(event)">
+    <label>Carro (marca, modelo y año)<input id="carro" placeholder="Ej.: Toyota Corolla 2015" required></label>
+    <fieldset><legend>¿Qué notas?</legend><label class="sint"><input type="checkbox" value="luz de check engine">Luz de check engine</label><label class="sint"><input type="checkbox" value="no enfría el aire">No enfría el aire</label><label class="sint"><input type="checkbox" value="ruido al frenar o en baches">Ruido al frenar o en baches</label><label class="sint"><input type="checkbox" value="toca cambio de aceite">Toca cambio de aceite</label><label class="sint"><input type="checkbox" value="falla eléctrica">Falla eléctrica</label></fieldset>
+    <label>¿Cuándo puedes traerlo?<select id="cuando"><option>Lo antes posible</option><option>Esta semana</option><option>La próxima semana</option></select></label>
+    <button class="btn nar" type="submit">Enviar por WhatsApp</button>
+  </form>
+</section>
+<section>
+  <div class="info">
+    <div><b>Taller</b><br>337 N Ivey Ln, Orlando, FL 32811<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=337+N+Ivey+Ln%2C+Orlando%2C+FL+32811">Cómo llegar</a></div>
+    <div><b>Horario</b><br>Lunes a sábado 9:00 AM – 5:00 PM<br>Domingo cerrado<br><small>Según Google Maps, 13-dic-2026.</small></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Mechanicatlas (mecánico). No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Mechanicatlas, quiero una revisión para mi carro.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 786-935-6933.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+function enviar(e){e.preventDefault();const c=document.getElementById('carro').value.trim(),s=[...document.querySelectorAll('.sint input:checked')].map(i=>i.value);
+if(!c){toast('Escribe la marca, el modelo y el año.');return false}
+return wa('Hola Mechanicatlas, tengo un '+c+'.'+(s.length?' Noto: '+s.join(', ')+'.':'')+' Lo puedo llevar: '+document.getElementById('cuando').value.toLowerCase()+'.')}
+</script>
+</body>
+</html>

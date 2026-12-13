@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pan American Bakery · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Raleway:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Raleway:wght@400;700&display=swap"></noscript>
+<style>
+
+:root{--menta:#CDEBDF;--verde:#12403C;--coral:#A8392F;--arena:#FFF9EE;--oro:#C9A227}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Raleway,system-ui,sans-serif;background:var(--arena);color:var(--verde);line-height:1.6}
+a{color:inherit}
+header{background:var(--menta);padding:30px 18px 0;text-align:center}
+.deco{width:min(320px,100%);margin:0 auto;border:3px solid var(--verde);border-bottom:0;border-radius:160px 160px 0 0;padding:34px 18px 20px;background:var(--arena)}
+.deco .rayos{height:24px;background:repeating-conic-gradient(from 270deg at 50% 100%,var(--oro) 0 6deg,transparent 6deg 18deg);margin:-10px auto 10px;width:160px}
+.marca{font-family:Limelight,Georgia,serif;font-size:32px;line-height:1.05}
+.marca small{display:block;font-family:Raleway,sans-serif;font-weight:700;font-size:13px;letter-spacing:4px;margin-top:8px}
+h1{font-family:Limelight,Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;max-width:620px;margin:26px auto 10px}
+.lead{max-width:500px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:99px;font-weight:700;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid var(--verde);background:#fff;color:var(--verde);cursor:pointer}
+.btn.v{background:var(--verde);color:#fff}
+.fila{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+section{padding:28px 18px;max-width:900px;margin:0 auto}
+h2{font-family:Limelight,Georgia,serif;font-weight:400;font-size:28px;text-align:center}
+.nota{text-align:center;font-size:14px;color:#3B5E5A;margin:4px 0 16px}
+.ventanita{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.vit{background:#fff;border:2px solid var(--verde);border-radius:18px 18px 4px 4px;padding:16px;text-align:center}
+.vit h3{font-family:Limelight,serif;font-weight:400;font-size:20px}
+.fiesta{background:var(--verde);color:#fff;border-radius:24px;padding:22px}
+.fiesta h2{color:#fff}
+.fiesta .linea{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.fiesta select{font:inherit;padding:10px;border-radius:12px;border:0;color:var(--verde)}
+.fiesta .btn{border-color:#fff}
+.efectivo{text-align:center;font-weight:700;color:var(--coral);border:2px solid var(--coral);border-radius:99px;padding:8px 16px;display:inline-block}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info div{background:var(--menta);border-radius:18px;padding:18px}
+footer.pie{background:var(--verde);color:#DDF0E8;text-align:center;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:#fff}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="deco"><div class="rayos" aria-hidden="true"></div>
+    <div class="marca">Pan American<small>BAKERY · CLAIRMONT RD</small></div></div>
+</header>
+<section style="text-align:center">
+  <h1>Café cubano, pan y pastelitos para la fiesta</h1>
+  <p class="lead">Encarga tus pastelitos con días de anticipación y pasa por ellos listos.</p>
+  <p style="margin-top:12px;font-weight:700">★ 4.6 en Google · 133 reseñas</p>
+  <div class="fila"><a class="btn v" href="#fiesta">Encargar para una fiesta</a><a class="btn" href="tel:+17704572172">Llamar</a></div>
+</section>
+<section>
+  <h2>La ventanita</h2>
+  <p class="nota">Lo que anuncia su vitrina según fotos públicas.</p>
+  <div class="ventanita">
+    <div class="vit"><h3>Café cubano</h3>Para llevar.</div>
+    <div class="vit"><h3>Pan</h3>Del día.</div>
+    <div class="vit"><h3>Sándwiches</h3>Sándwich cubano, según el letrero de su vitrina.</div>
+    <div class="vit"><h3>Pastelitos</h3>Guayaba y queso, y de carne.</div>
+  </div>
+</section>
+<section id="fiesta">
+  <div class="fiesta">
+    <h2>Pedido para fiesta</h2>
+    <div class="linea"><span>Pastelitos de guayaba y queso</span><label class="sr"><select id="g" aria-label="Cantidad de pastelitos de guayaba y queso"><option value="0">0</option><option>12</option><option>24</option><option>50</option><option>100</option></select></label></div><div class="linea"><span>Pastelitos de carne</span><label class="sr"><select id="c" aria-label="Cantidad de pastelitos de carne"><option value="0">0</option><option>12</option><option>24</option><option>50</option><option>100</option></select></label></div>
+    <div class="fila"><a class="btn" href="#" onclick="return enviar()">Enviar por WhatsApp</a></div>
+  </div>
+</section>
+<section style="text-align:center"><span class="efectivo">Solo efectivo, según Google Maps</span></section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>3671 Clairmont Rd, Atlanta, GA 30341<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=3671+Clairmont+Rd%2C+Atlanta%2C+GA+30341">Cómo llegar</a></div>
+    <div><b>Horario</b><br>Lunes a viernes 9:00 AM – 7:00 PM<br>Sábado 9:00 AM – 4:00 PM<br>Domingo cerrado<br><small>Según Google Maps, 13-dic-2026.</small></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Pan American Bakery. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Pan American Bakery, tengo una pregunta.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 770-457-2172.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+function enviar(){const g=+document.getElementById('g').value,c=+document.getElementById('c').value;if(!g&&!c){toast('Elige cuántos pastelitos quieres.');return false}
+const l=[];if(g)l.push(g+' de guayaba y queso');if(c)l.push(c+' de carne');return wa('Hola Pan American Bakery, quiero encargar pastelitos para una fiesta: '+l.join(' y ')+'. Pago en efectivo al recoger.')}
+</script>
+</body>
+</html>

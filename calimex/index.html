@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Calimex Deli · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;600;700&display=swap"></noscript>
+<style>
+:root{--kraft:#E9D8B4;--masa:#F3C74C;--chile:#B8321F;--nopal:#2F6B3A;--tinta:#2A1E14;--papel:#FBF3E2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Work Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.5}
+a{color:inherit}
+.picado{height:34px;background:
+ linear-gradient(135deg,transparent 50%,var(--papel) 50%) 0 22px/24px 12px repeat-x,
+ linear-gradient(90deg,var(--chile) 0 25%,var(--masa) 25% 50%,var(--nopal) 50% 75%,#D9578A 75%) 0 0/192px 34px repeat-x}
+header{padding:20px 18px 10px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo{font-family:'Alfa Slab One',Rockwell,serif;font-size:30px;color:var(--chile);line-height:1}
+.logo small{display:block;font-family:'Work Sans',sans-serif;font-size:12px;letter-spacing:3px;color:var(--tinta);font-weight:700;margin-top:4px}
+.tel{font-weight:700;text-decoration:none;background:var(--tinta);color:var(--masa);padding:8px 12px;border-radius:8px;font-size:14px;white-space:nowrap}
+.hero{margin:10px 18px 0;background:var(--kraft);border:3px solid var(--tinta);border-radius:6px;padding:24px 20px;position:relative}
+.hero:before{content:"DESDE EL COMAL";position:absolute;top:-13px;left:16px;background:var(--chile);color:#fff;font-weight:700;font-size:12px;letter-spacing:2px;padding:4px 10px}
+.hero h1{font-family:'Alfa Slab One',Rockwell,serif;font-weight:400;font-size:34px;line-height:1.05}
+.hero p{margin:12px 0 18px}
+.btn{display:inline-block;padding:14px 18px;font-weight:700;text-decoration:none;border:3px solid var(--tinta);border-radius:6px;font-size:16px;background:#fff;cursor:pointer}
+.btn.wa{background:#25D366;color:#063b1d}
+.btn.rojo{background:var(--chile);color:#fff}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.menudo{margin:26px 18px 0;background:var(--chile);color:#fff;border-radius:6px;padding:22px 20px;box-shadow:6px 6px 0 var(--tinta)}
+.menudo h2{font-family:'Alfa Slab One',serif;font-weight:400;font-size:26px;line-height:1.1;margin-bottom:8px}
+.menudo ul{margin:10px 0 16px 18px}
+.menudo .btn{border-color:#fff}
+section{padding:34px 18px;max-width:960px;margin:0 auto}
+h2.t{font-family:'Alfa Slab One',serif;font-weight:400;font-size:30px;color:var(--chile);margin-bottom:4px}
+.nota{font-size:14px;color:#6b5a45;margin-bottom:18px}
+.pizarra{background:var(--tinta);color:#f6ecd6;border-radius:6px;padding:20px;border:8px solid #7a5a3a}
+.pizarra h3{color:var(--masa);font-size:16px;letter-spacing:2px;text-transform:uppercase;margin:14px 0 6px}
+.pizarra h3:first-child{margin-top:0}
+.item{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed rgba(246,236,214,.25)}
+.item span:last-child{color:#cbb995;font-size:13px;white-space:nowrap}
+.item em{display:block;font-style:normal;font-size:13px;color:#cbb995}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.ficha{background:#fff;border:3px solid var(--tinta);border-radius:6px;padding:18px}
+.ficha h3{font-family:'Alfa Slab One',serif;font-weight:400;font-size:20px;margin-bottom:8px}
+.fila{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eee2c8}
+.fila:last-child{border:0}
+.sello{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;background:var(--masa);padding:4px 10px;border-radius:4px}
+footer{background:var(--tinta);color:#d9c9a6;text-align:center;padding:26px 18px 96px;font-size:14px;margin-top:10px}
+footer strong{display:block;color:var(--masa);margin-bottom:6px}
+.flotante{position:fixed;right:16px;bottom:16px;background:#25D366;color:#063b1d;border:3px solid var(--tinta);border-radius:6px;padding:12px 16px;font-weight:700;text-decoration:none;z-index:9}
+#toast{position:fixed;left:16px;right:16px;bottom:80px;background:var(--tinta);color:#fff;padding:14px;border-radius:6px;font-size:14px;display:none;z-index:10}
+@media(min-width:760px){.hero,.menudo{max-width:924px;margin-left:auto;margin-right:auto}.hero h1{font-size:48px}}
+
+/* Ajustes de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="picado"></div>
+<header>
+  <div class="logo">Calimex<small>RESTAURANT · DELI · EAST LA</small></div>
+  <a class="tel" href="tel:+13232617271">(323) 261-7271</a>
+</header>
+
+<div class="hero">
+  <h1>Tortillas hechas a mano, carnitas y menudo de fin de semana</h1>
+  <p>Comida mexicana en el 711 S Kern Ave. Pide para llevar o aparta tu menudo antes de que se acabe.</p>
+  <div class="btns">
+    <a class="btn wa" href="#" onclick="return wa('Hola Calimex, quiero hacer un pedido para llevar.')">Pedir por WhatsApp</a>
+    <a class="btn" href="#menu">Ver menú</a>
+  </div>
+</div>
+
+<div class="menudo">
+  <h2>Menudo sábado y domingo</h2>
+  Se acaba temprano. Apártalo por WhatsApp y pasa por él:
+  <ul><li>Dinos cuántos litros y a qué hora pasas.</li><li>Puedes traer tu propia olla.</li></ul>
+  <a class="btn wa" href="#" onclick="return wa('Hola Calimex, quiero apartar menudo para este fin de semana. Litros: __ · Hora: __ · Llevo mi olla: sí/no')">Apartar mi menudo</a>
+</div>
+
+<section id="menu">
+  <h2 class="t">Lo de la casa</h2>
+  <p class="nota">Platos que más mencionan los clientes.</p>
+  <div class="pizarra">
+    <h3>Del comal</h3>
+    <div class="item"><span>Tortillas de maíz hechas a mano<em>Para acompañar o para llevar a casa</em></span></div>
+    <h3>Tacos</h3>
+    <div class="item"><span>Tacos de carnitas</span></div>
+    <div class="item"><span>Tacos de chicharrón</span></div>
+    <div class="item"><span>Tacos de carne asada</span></div>
+    <div class="item"><span>Tacos de guisado</span></div>
+    <h3>Burritos y platos</h3>
+    <div class="item"><span>Burrito de chile relleno<em>De los más pedidos</em></span></div>
+    <div class="item"><span>Tostadas</span></div>
+    <h3>Caldos</h3>
+    <div class="item"><span>Menudo<em>Sábado y domingo, con chile de árbol</em></span></div>
+    <div class="item"><span>Pozole</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="grid">
+    <div class="ficha">
+      <h3>Horario</h3>
+      <div class="fila"><span>Lunes a viernes</span><b>8:00 AM – 8:00 PM</b></div>
+      <div class="fila"><span>Sábado</span><b>6:30 AM – 8:00 PM</b></div>
+      <div class="fila"><span>Domingo</span><b>6:30 AM – 5:00 PM</b></div>
+      <small>Horario según Google Maps (13-dic-2026).</small>
+    </div>
+    <div class="ficha">
+      <h3>Dónde estamos</h3>
+      711 S Kern Ave<br>Los Angeles, CA 90022<br><br>
+      <a class="btn rojo" href="https://www.google.com/maps/search/?api=1&query=711+S+Kern+Ave+Los+Angeles+CA+90022">Cómo llegar</a>
+      
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  Demo privada preparada para Calimex. No es su sitio oficial.<br>
+  Datos de fuentes públicas consultadas el 13-dic-2026.
+</footer>
+<a class="flotante" href="#" onclick="return wa('Hola Calimex, tengo una pregunta.')">WhatsApp</a>
+<div id="toast"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',4200)}
+function wa(m){if(!WA_OK){toast('Demo: aquí irá el WhatsApp de Calimex. Mientras tanto, llama al (323) 261-7271.');return false}location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);return false}
+</script>
+</body>
+</html>

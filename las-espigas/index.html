@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Las Espigas Bakery · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@700&family=Lora:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@700&family=Lora:wght@400;700&display=swap"></noscript>
+<style>
+
+:root{--alba:#FFF1D6;--miel:#FFD9A0;--trigo:#7A4B0B;--cielo:#2B5C9E;--tinta:#2B1D0E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Lora,Georgia,serif;background:var(--alba);color:var(--tinta);line-height:1.6}
+a{color:inherit}
+header{padding:30px 18px 40px;text-align:center;background:linear-gradient(180deg,#FFE7B8 0,var(--alba) 100%);position:relative;overflow:hidden}
+.sol{width:120px;height:60px;border-radius:120px 120px 0 0;background:#F6B23C;margin:0 auto 18px;box-shadow:0 0 0 14px rgba(246,178,60,.25),0 0 0 28px rgba(246,178,60,.12)}
+.marca{font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:6px;text-transform:uppercase;color:var(--trigo);font-size:15px}
+h1{font-family:'Josefin Sans',sans-serif;font-size:40px;line-height:1.1;margin:10px auto;max-width:620px}
+header p{max-width:500px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:99px;font-family:'Josefin Sans',sans-serif;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--trigo);background:#fff;color:var(--trigo);cursor:pointer}
+.btn.trigo{background:var(--trigo);color:#fff}
+.fila{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+section{padding:28px 18px;max-width:900px;margin:0 auto}
+h2{font-family:'Josefin Sans',sans-serif;font-size:30px;color:var(--trigo)}
+.nota{font-size:14px;color:#5e4a33;margin:4px 0 16px}
+.dia{display:grid;gap:14px}
+.momento{display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:start;background:#fff;border-radius:20px;padding:16px}
+.hora{font-family:'Josefin Sans',sans-serif;font-weight:700;text-align:center;background:var(--miel);border-radius:14px;padding:10px 4px;font-size:15px}
+.momento h3{font-family:'Josefin Sans',sans-serif;font-size:20px}
+.encargo{background:var(--cielo);color:#fff;border-radius:22px;padding:22px}
+.encargo h2{color:#fff}
+.encargo label{display:grid;gap:6px;font-weight:700;margin:12px 0}
+.encargo select{font:inherit;padding:12px;border-radius:12px;border:0;width:100%;color:var(--tinta)}
+.encargo .btn{border-color:#fff}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info div{background:#fff;border-radius:20px;padding:18px}
+footer.pie{background:var(--trigo);color:#FBEBD3;text-align:center;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:#fff}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="sol" aria-hidden="true"></div>
+  <div class="marca">Las Espigas · Bakery</div>
+  <h1>Pan dulce, desayuno y pasteles en Southern Ave</h1>
+  <p>Mira qué hay a cada hora del día y encarga tu pastel sin tener que pasar primero.</p>
+  <p style="margin-top:12px;font-weight:700">★ 5.0 en Google · 95 reseñas</p>
+  <div class="fila"><a class="btn trigo" href="#encargo">Encargar pastel</a><a class="btn" href="tel:+16237076701">Llamar</a></div>
+</header>
+<section>
+  <h2>Un día en Las Espigas</h2>
+  <p class="nota">Lo que mencionan sus clientes en reseñas públicas.</p>
+  <div class="dia">
+    <div class="momento"><div class="hora">Temprano</div><div><h3>Pan dulce y desayuno</h3>Pan recién hecho y desayuno mexicano para empezar el día.</div></div>
+    <div class="momento"><div class="hora">Mediodía</div><div><h3>Tacos de asada</h3>Para comer algo rápido sin salir del barrio.</div></div>
+    <div class="momento"><div class="hora">Tarde</div><div><h3>Licuados y postres</h3>Licuados, tres leches y cheesecake de fresa.</div></div>
+  </div>
+</section>
+<section id="encargo">
+  <div class="encargo">
+    <h2>Encarga tu pastel</h2>
+    <label>Pastel<select id="pastel"><option>Tres leches</option><option>Cheesecake de fresa</option><option>Otro (lo platicamos)</option></select></label>
+    <label>¿Para cuándo?<select id="cuando"><option>Esta semana</option><option>Fin de semana</option><option>Fecha especial</option></select></label>
+    <a class="btn" href="#" onclick="return enviar()">Enviar por WhatsApp</a>
+  </div>
+</section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>1810 W Southern Ave #105, Phoenix, AZ 85041<br>Estacionamiento fácil, según reseñas.<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=1810+W+Southern+Ave+%23105%2C+Phoenix%2C+AZ+85041">Cómo llegar</a></div>
+    <div><b>Horario</b><br>Todos los días, 6:00 AM – 9:00 PM<br><small>Según Google Maps, 13-dic-2026.</small></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Las Espigas Bakery. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Las Espigas, tengo una pregunta.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 623-707-6701.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+function enviar(){return wa('Hola Las Espigas, quiero encargar: '+document.getElementById('pastel').value+', para '+document.getElementById('cuando').value.toLowerCase()+'.')}
+</script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panaderia La Obregonense · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Manrope:wght@400;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Manrope:wght@400;800&display=swap"></noscript>
+<style>
+
+:root{--nogal:#2B1B12;--brasa:#F28C28;--harina:#F7EFE3;--madera:#4A3022;--suave:#D8C8B4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--nogal);color:var(--harina);line-height:1.6}
+a{color:inherit}
+header{padding:34px 18px;max-width:900px;margin:0 auto}
+.kick{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--brasa);font-weight:800}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:52px;line-height:1;margin:12px 0}
+h1 i{color:var(--brasa)}
+.lead{max-width:520px;color:var(--suave);font-size:17px}
+.horno{height:90px;margin:24px 18px 0;border-radius:90px 90px 0 0;background:radial-gradient(ellipse at 50% 120%,#FFB45E 0,#F28C28 25%,#8A3B12 50%,var(--madera) 70%);max-width:420px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:2px;font-weight:800;text-decoration:none;font-family:inherit;font-size:15px;letter-spacing:1px;border:1px solid var(--harina);background:transparent;color:var(--harina);cursor:pointer}
+.btn.br{background:var(--brasa);color:var(--nogal);border-color:var(--brasa)}
+.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+section{padding:30px 18px;max-width:900px;margin:0 auto;border-top:1px solid var(--madera)}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:700}
+.nota{font-size:14px;color:var(--suave);margin:4px 0 18px}
+.vitrina{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.pan{background:var(--madera);padding:20px;border-radius:2px}
+.pan h3{font-family:'Cormorant Garamond',serif;font-size:26px}
+.ctl{display:flex;gap:8px;align-items:center;margin-top:12px}
+.ctl button{width:44px;height:44px;border:1px solid var(--harina);background:transparent;color:var(--harina);font-size:20px;cursor:pointer}
+.ctl output{min-width:26px;text-align:center;font-weight:800;font-size:18px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.info div{border:1px solid var(--madera);padding:18px}
+footer.pie{background:#1E130C;color:var(--suave);text-align:center;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:var(--brasa)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#25D366}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<div class="horno" aria-hidden="true"></div>
+<header>
+  <span class="kick">Panadería mexicana · Camelback Rd</span>
+  <h1>Conchas y besos <i>recién salidos</i> del horno</h1>
+  <p class="lead">Aparta tu charola de pan dulce y pásala a recoger. Ideal para el café de la tarde o la reunión del domingo.</p>
+  <p style="margin-top:12px;font-weight:800;color:var(--brasa)">★ 4.9 en Google · 75 reseñas</p>
+  <div class="fila"><a class="btn br" href="#charola">Apartar mi charola</a><a class="btn" href="tel:+14802982053">Llamar</a></div>
+</header>
+<section id="charola">
+  <h2>Arma tu charola</h2>
+  <p class="nota">Panes que mencionan sus reseñas públicas.</p>
+  <div class="vitrina">
+    <div class="pan"><h3>Conchas</h3>El clásico del pan dulce.<div class="ctl"><button type="button" aria-label="Quitar conchas" onclick="c(0,-1)">−</button><output id="q0">0</output><button type="button" aria-label="Agregar conchas" onclick="c(0,1)">+</button></div></div>
+    <div class="pan"><h3>Besos</h3>Para compartir.<div class="ctl"><button type="button" aria-label="Quitar besos" onclick="c(1,-1)">−</button><output id="q1">0</output><button type="button" aria-label="Agregar besos" onclick="c(1,1)">+</button></div></div>
+    <div class="pan"><h3>Del día</h3>Pregunta qué más salió del horno hoy.</div>
+  </div>
+  <div class="fila"><a class="btn br" href="#" onclick="return enviar()">Enviar por WhatsApp</a></div>
+</section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>3446 W Camelback Rd #138, Phoenix, AZ 85017<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=3446+W+Camelback+Rd+%23138%2C+Phoenix%2C+AZ+85017">Cómo llegar</a></div>
+    <div><b>Horario</b><br>Todos los días, 7:00 AM – 8:00 PM<br><small>Según Google Maps, 13-dic-2026.</small></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Panaderia La Obregonense. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola La Obregonense, tengo una pregunta.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 480-298-2053.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+const IT=['conchas','besos'],Q=[0,0];function c(i,d){Q[i]=Math.max(0,Math.min(60,Q[i]+d));document.getElementById('q'+i).textContent=Q[i]}
+function enviar(){const l=IT.map((x,i)=>Q[i]?Q[i]+' '+x:'').filter(Boolean);if(!l.length){toast('Agrega pan a tu charola.');return false}return wa('Hola La Obregonense, quiero apartar: '+l.join(' y ')+'.')}
+</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sinfonia Del Mar 1 · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;700&display=swap"></noscript>
+<style>
+
+:root{--mar:#0B3C5D;--azulejo:#F7FAFC;--junta:#D3DEE8;--carne:#B03A2E;--tinta:#10202E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Barlow,system-ui,sans-serif;background:var(--azulejo);color:var(--tinta);line-height:1.55}
+a{color:inherit}
+header{background:#fff linear-gradient(var(--junta) 2px,transparent 2px) 0 0/48px 26px,linear-gradient(90deg,var(--junta) 2px,transparent 2px) 0 0/48px 26px;padding:28px 18px;border-bottom:8px solid var(--mar)}
+.placa{background:var(--mar);color:#fff;display:inline-block;padding:16px 20px;border-radius:6px}
+.placa b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:36px;line-height:1;display:block;letter-spacing:1px}
+.placa span{font-size:13px;letter-spacing:3px;text-transform:uppercase}
+.hero{background:#fff;margin-top:18px;padding:18px;border-radius:8px;max-width:620px;box-shadow:0 6px 20px rgba(11,60,93,.12)}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1.1;text-transform:uppercase}
+.hero p{margin:8px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:6px;font-weight:700;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid var(--mar);background:#fff;color:var(--mar);cursor:pointer}
+.btn.mar{background:var(--mar);color:#fff}
+.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+section{padding:28px 18px;max-width:920px;margin:0 auto}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:30px;text-transform:uppercase;color:var(--mar)}
+.nota{font-size:14px;color:#3E5466;margin:4px 0 16px}
+.switch{display:flex;border:2px solid var(--mar);border-radius:8px;overflow:hidden;max-width:420px}
+.switch button{flex:1;font:inherit;font-weight:700;padding:12px;border:0;background:#fff;color:var(--mar);cursor:pointer}
+.switch button[aria-selected=true]{background:var(--mar);color:#fff}
+.mostrador{background:#fff;border-radius:8px;padding:6px 18px;margin-top:14px;border-left:8px solid var(--carne)}
+.mostrador li{list-style:none;padding:12px 0;border-bottom:1px solid var(--junta);display:flex;justify-content:space-between;gap:10px}
+.mostrador li:last-child{border:0}
+.mostrador small{color:#4A5F70}
+.promo{border:3px dashed var(--carne);border-radius:8px;padding:16px;background:#fff}
+.promo b{color:var(--carne)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info div{background:#fff;border-radius:8px;padding:18px;border-top:4px solid var(--mar)}
+footer.pie{background:var(--mar);color:#DCE8F2;text-align:center;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:#fff}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="placa"><b>Sinfonía del Mar</b><span>Carnicería · Taquería · Buford Hwy</span></div>
+  <div class="hero">
+    <h1>Tacos al mostrador y carne para la casa, en el mismo lugar</h1>
+    <p>Mira el menú de la taquería y pregunta por la carnicería antes de venir.</p>
+    <p><b>★ 4.8 en Google · 264 reseñas</b></p>
+    <div class="fila"><a class="btn mar" href="#menu">Ver menú</a><a class="btn" href="tel:+14042710016">Llamar</a></div>
+  </div>
+</header>
+<section id="menu">
+  <h2>Escoge tu mostrador</h2>
+  <p class="nota">Platos que aparecen en reseñas y fotos públicas.</p>
+  <div class="switch" role="tablist"><button type="button" role="tab" aria-selected="true" onclick="ver(0)">Taquería</button><button type="button" role="tab" aria-selected="false" onclick="ver(1)">Carnicería</button></div>
+  <ul class="mostrador" id="m0" role="tabpanel"><li>Tacos de carnitas</li><li>Tacos de chorizo</li><li>Tacos de res</li><li>Quesabirrias</li><li>Sopes</li><li>Pambazo</li><li>Tortas</li><li>Tostadas</li></ul>
+  <div class="mostrador" id="m1" role="tabpanel" hidden><p style="padding:12px 0">Carnicería en el mismo local, según el letrero que se ve en sus fotos públicas. Este espacio es para sus cortes, con foto.</p>
+    <p style="padding-bottom:12px"><a class="btn mar" href="#" onclick="return wa('Hola Sinfonía del Mar, quiero preguntar por la carne de hoy.')">Preguntar por WhatsApp</a></p></div>
+</section>
+<section>
+</section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>3326 Buford Hwy NE, Atlanta, GA 30329<br>Brookhaven Landing<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=3326+Buford+Hwy+NE%2C+Atlanta%2C+GA+30329">Cómo llegar</a></div>
+    <div><b>Horario</b><br>Domingo a jueves 9:00 AM – 8:00 PM<br>Viernes y sábado 9:00 AM – 8:30 PM<br><small>Según Google Maps, 13-dic-2026.</small></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Sinfonia Del Mar 1. No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Sinfonía del Mar, quiero hacer un pedido.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 404-271-0016.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+function ver(n){document.querySelectorAll('[role=tab]').forEach((b,i)=>b.setAttribute('aria-selected',i===n));[0,1].forEach(i=>document.getElementById('m'+i).hidden=i!==n)}
+</script>
+</body>
+</html>

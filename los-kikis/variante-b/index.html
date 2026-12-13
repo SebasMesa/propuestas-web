@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Los Kikis Birrieria y Taqueria · Variante B · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Karla:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Karla:wght@400;700&display=swap"></noscript>
+<style>
+
+:root{--pizarra:#1F2421;--tiza:#F4F1EA;--chile:#E4572E;--maiz:#F6C343;--consome:#7A1712}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Karla,system-ui,sans-serif;background:var(--consome);color:var(--tiza);line-height:1.55}
+a{color:inherit}
+header{padding:28px 18px;text-align:center}
+.logo{font-family:'Alfa Slab One',Georgia,serif;font-size:40px;line-height:1;color:var(--maiz)}
+.logo small{display:block;font-family:Karla,sans-serif;font-size:14px;letter-spacing:4px;color:var(--tiza);margin-top:8px;font-weight:700}
+h1{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;font-size:32px;line-height:1.15;margin:20px auto 10px;max-width:600px}
+header p{max-width:480px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid var(--tiza);background:transparent;color:var(--tiza);cursor:pointer}
+.btn.maiz{background:var(--maiz);color:var(--pizarra);border-color:var(--maiz)}
+.fila{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.pizarra{background:var(--pizarra);border:10px solid #6B4423;border-radius:8px;margin:10px 14px 24px;padding:22px 18px;max-width:880px}
+@media(min-width:908px){.pizarra{margin:10px auto 24px}}
+h2{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;font-size:26px;color:var(--maiz);text-align:center}
+.nota{text-align:center;font-size:14px;color:#D9D3C7;margin:4px 0 16px}
+.linea{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px dashed #556058}
+.linea:last-of-type{border:0}
+.linea small{display:block;color:#C9C3B6}
+.ctl{display:flex;gap:8px;align-items:center}
+.ctl button{width:44px;height:44px;border-radius:8px;border:2px solid var(--tiza);background:transparent;color:var(--tiza);font-size:22px;cursor:pointer}
+.ctl output{min-width:24px;text-align:center;font-weight:700;font-size:20px}
+.salsas{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+.salsas span{border:2px solid var(--chile);border-radius:99px;padding:6px 12px;font-weight:700}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;padding:0 14px 24px;max-width:908px;margin:0 auto}
+.info div{background:#5C110D;border-radius:14px;padding:18px}
+footer.pie{background:var(--pizarra);color:#D9D3C7;text-align:center;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:var(--maiz)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+
+/* Variante B: claro y geométrico, rosa mexicano y turquesa */
+:root{--pizarra:#FFFFFF;--tiza:#1A1A1A;--chile:#C2185B;--maiz:#C2185B;--consome:#FFF7F0}
+body{background:var(--consome);color:#1A1A1A}
+header{background:#fff;border-bottom:10px solid transparent;border-image:repeating-linear-gradient(90deg,#C2185B 0 30px,#00838F 30px 60px,#F9A825 60px 90px) 10}
+.logo,h1,h2{font-family:'Archivo Black',Impact,sans-serif}
+.logo small{color:#00838F}
+.btn{color:#1A1A1A;border-color:#1A1A1A;border-radius:0}
+.btn.maiz{background:#C2185B;color:#fff;border-color:#C2185B}
+.pizarra{background:#fff;border:3px solid #1A1A1A;border-radius:0;box-shadow:8px 8px 0 #00838F}
+.nota{color:#4A4A4A}
+.linea{border-bottom:2px solid #F1E3DA}
+.linea small{color:#5A5A5A}
+.ctl button{border-color:#1A1A1A;color:#1A1A1A;border-radius:0}
+.info div{background:#00838F;color:#fff;border-radius:0}
+.info .btn{color:#fff;border-color:#fff}
+footer.pie{background:#1A1A1A;color:#E0E0E0}
+footer.pie strong{color:#F9A825}
+.flota{background:#25D366;color:#073b1d;border-color:#073b1d}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Los Kikis<small>BIRRIERÍA Y TAQUERÍA · PHOENIX</small></div>
+  <h1>Quesabirria, consomé y tortillas hechas a mano en Oak St</h1>
+  <p>Arma tu orden, mándala y pásala a recoger. Así no esperas en la fila.</p>
+  <p style="margin-top:12px;font-weight:700;color:var(--maiz)">★ 4.8 en Google · 175 reseñas</p>
+  <div class="fila"><a class="btn maiz" href="#orden">Armar mi orden</a><a class="btn" href="tel:+16023201411">Llamar</a></div>
+</header>
+<div class="pizarra" id="orden">
+  <h2>Hoy en el pizarrón</h2>
+  <p class="nota">Platos que mencionan las reseñas públicas.</p>
+  <div class="linea"><span>Tacos de quesabirria<small>con queso derretido</small></span><span class="ctl"><button type="button" aria-label="Quitar Tacos de quesabirria" onclick="c(0,-1)">−</button><output id="q0">0</output><button type="button" aria-label="Agregar Tacos de quesabirria" onclick="c(0,1)">+</button></span></div><div class="linea"><span>Consomé<small>para remojar</small></span><span class="ctl"><button type="button" aria-label="Quitar Consomé" onclick="c(1,-1)">−</button><output id="q1">0</output><button type="button" aria-label="Agregar Consomé" onclick="c(1,1)">+</button></span></div><div class="linea"><span>Tacos de birria<small>tortilla hecha a mano</small></span><span class="ctl"><button type="button" aria-label="Quitar Tacos de birria" onclick="c(2,-1)">−</button><output id="q2">0</output><button type="button" aria-label="Agregar Tacos de birria" onclick="c(2,1)">+</button></span></div>
+  <p style="margin:16px 0 8px;text-align:center" id="tot">Tu orden está vacía.</p>
+  <div class="fila"><a class="btn maiz" href="#" onclick="return enviar()">Enviar por WhatsApp</a></div>
+</div>
+<div class="pizarra">
+  <h2>Barra de salsas</h2>
+  <p class="nota">Sus clientes destacan la barra de salsas.</p>
+  <p style="text-align:center">Pregunta en el mostrador qué salsas hay hoy.</p>
+</div>
+<div class="info">
+  <div><b>Dirección</b><br>3201 E Oak St, Phoenix, AZ 85008<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=3201+E+Oak+St%2C+Phoenix%2C+AZ+85008">Cómo llegar</a></div>
+  <div><b>Horario</b><br>Lunes a jueves 10:00 AM – 9:00 PM<br>Viernes 10:00 AM – 10:00 PM<br>Sábado 8:00 AM – 10:00 PM<br>Domingo 8:00 AM – 9:00 PM<br><small>Según Google Maps, 13-dic-2026.</small></div>
+</div>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para Los Kikis Birrieria y Taqueria. No es su sitio oficial. Variante B: misma información con otra dirección visual.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola Los Kikis, quiero hacer un pedido.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 602-320-1411.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+const IT=['tacos de quesabirria','consomé','tacos de birria'],Q=[0,0,0];
+function c(i,d){Q[i]=Math.max(0,Math.min(40,Q[i]+d));document.getElementById('q'+i).textContent=Q[i];const t=Q.reduce((a,b)=>a+b,0);document.getElementById('tot').textContent=t?'Llevas '+t+' en tu orden.':'Tu orden está vacía.'}
+function enviar(){const l=IT.map((x,i)=>Q[i]?Q[i]+' '+x:'').filter(Boolean);if(!l.length){toast('Agrega algo a tu orden.');return false}return wa('Hola Los Kikis, quiero pedir: '+l.join(', ')+'.')}
+</script>
+</body>
+</html>

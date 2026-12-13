@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ena's Secret Bake · Variante B · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;700&display=swap"></noscript>
+<style>
+:root{--rosa:#F7C6D0;--rosa2:#E8798F;--menta:#BFE6D7;--crema:#FFF6EE;--cacao:#4A2C2A;--oro:#C99A3B;--rosaT:#B5405A;--oroT:#8A6420}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Quicksand,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--crema);color:var(--cacao);line-height:1.55}
+a{color:inherit}
+.toldo{height:26px;background:repeating-linear-gradient(90deg,var(--rosa2) 0 26px,#fff 26px 52px);border-bottom-left-radius:0;position:relative}
+.toldo:after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:radial-gradient(circle at 13px 0,var(--rosa2) 12px,transparent 13px) 0 0/52px 10px repeat-x}
+header{text-align:center;padding:30px 18px 8px}
+.marca{font-family:Pacifico,'Brush Script MT',cursive;font-size:44px;color:var(--rosaT);line-height:1.1}
+.lema{letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--oroT);margin-top:6px}
+.prueba{display:inline-flex;gap:8px;align-items:center;background:#fff;border-radius:99px;padding:8px 14px;margin:16px auto 0;font-weight:700;font-size:14px;box-shadow:0 2px 10px rgba(74,44,42,.08)}
+.prueba b{color:var(--oroT)}
+.hero{text-align:center;padding:18px 20px 34px}
+.hero h1{font-size:28px;line-height:1.2;max-width:520px;margin:0 auto 10px}
+.hero p{max-width:480px;margin:0 auto 20px}
+.btn{display:inline-block;padding:14px 22px;border-radius:99px;font-weight:700;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.wa{background:#25D366;color:#063b1d}
+.btn.rosa{background:var(--rosaT);color:#fff}
+.btn.linea{border:2px solid var(--cacao);background:transparent}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+section{padding:36px 18px;max-width:980px;margin:0 auto}
+h2{font-family:Pacifico,cursive;font-weight:400;color:var(--rosaT);font-size:32px;text-align:center;margin-bottom:6px}
+.intro{text-align:center;max-width:520px;margin:0 auto 22px}
+.vitrina{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.pieza{background:#fff;border-radius:24px;padding:18px;text-align:center;border:2px solid var(--rosa)}
+.pieza .ico{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:30px}
+.pieza h3{font-size:18px;margin-bottom:4px}
+.pieza p{font-size:14px;color:#7a5a55}
+.pieza .p{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;background:var(--crema);border-radius:99px;padding:3px 10px}
+.estrella{background:var(--cacao);color:#fff;border-color:var(--cacao)}
+.estrella p{color:#f3d9cf}.estrella .p{background:var(--oro);color:#2b1d05}
+.encargo{background:var(--menta);border-radius:28px;padding:24px 20px}
+.encargo h2{color:var(--cacao)}
+.campo{display:block;margin-bottom:12px;font-weight:700;font-size:15px}
+.campo select,.campo input,.campo textarea{display:block;width:100%;min-height:46px;margin-top:6px;padding:12px;border-radius:14px;border:2px solid #fff;font-size:16px;font-family:inherit;background:#fff;color:var(--cacao)}
+.horario{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.caja{background:#fff;border-radius:24px;padding:20px}
+.dia{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dotted var(--rosa)}
+.dia:last-child{border:0}
+footer{background:var(--cacao);color:#f3d9cf;text-align:center;padding:28px 18px 96px;font-size:14px}
+footer strong{display:block;color:#fff;font-size:15px;margin-bottom:6px}
+.flotante{position:fixed;right:16px;bottom:16px;background:#25D366;color:#063b1d;border-radius:99px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:9}
+#toast{position:fixed;left:16px;right:16px;bottom:80px;background:var(--cacao);color:#fff;padding:14px;border-radius:14px;font-size:14px;display:none;z-index:10}
+@media(min-width:760px){.marca{font-size:64px}.hero h1{font-size:36px}}
+
+/* Ajustes de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Variante B: café moderno, verde profundo y crema */
+:root{--rosa:#E8E1D3;--rosa2:#1F3D2B;--menta:#E8E1D3;--crema:#FAF7F0;--cacao:#1F3D2B;--oro:#B8862B;--rosaT:#1F3D2B;--oroT:#7A5A1A}
+body{font-family:Inter,system-ui,sans-serif}
+.toldo{height:8px;background:var(--cacao)}.toldo:after{display:none}
+header{text-align:left;max-width:980px;margin:0 auto}
+.marca{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:48px}
+.hero{text-align:left;max-width:980px;margin:0 auto}
+.hero h1{margin:0 0 10px;font-family:Fraunces,serif;font-size:34px}
+.hero p{margin:0 0 20px}
+.btns{justify-content:flex-start}
+h2{font-family:Fraunces,serif;font-weight:800;text-align:left}
+.intro{text-align:left;margin:0 0 22px}
+.btn{border-radius:2px}
+.btn.rosa{background:var(--cacao)}
+.pieza{border-radius:2px;border:1px solid #D6CFC0;text-align:left}
+.pieza .ico{margin:0 0 10px;border-radius:2px}
+.pieza p{color:#4A5A4F}
+.estrella p{color:#E3EEE6}
+.encargo{border-radius:2px}
+.caja{border-radius:2px}
+.dia{border-bottom-color:#D6CFC0}
+footer{background:var(--cacao);color:#E3EEE6}
+</style>
+</head>
+<body>
+<div class="toldo"></div>
+<header>
+  <div class="marca">Ena's Secret Bake</div>
+  <div class="lema">Repostería cubana · Hialeah</div>
+  <div class="prueba"><b>★ 4.7</b> en Google · más de 1,400 reseñas</div>
+</header>
+
+<div class="hero">
+  <h1>El pan con lechón que Hialeah recomienda y las tortas para tu próxima fiesta</h1>
+  <p>Mira lo que hay en la vitrina y encarga tu torta por WhatsApp con fecha y sabor, sin tener que llamar.</p>
+  <div class="btns">
+    <a class="btn rosa" href="#encargo">Encargar una torta</a>
+    <a class="btn linea" href="tel:+17865120153">Llamar</a>
+  </div>
+</div>
+
+<section>
+  <h2>La vitrina</h2>
+  <p class="intro">Pregunta por precios y por los dulces del día al hacer tu pedido.</p>
+  <div class="vitrina">
+    <div class="pieza estrella"><div class="ico" style="background:var(--oro)">🥪</div><h3>Pan con lechón</h3><p>El más nombrado en sus reseñas de Google.</p></div>
+    <div class="pieza"><div class="ico" style="background:var(--rosa)">🎂</div><h3>Tortas cubanas</h3><p>Para cumpleaños y celebraciones, por encargo.</p></div>
+    <div class="pieza"><div class="ico" style="background:var(--menta)">🥥</div><h3>Cake de coco cubano</h3><p>Pregunta por disponibilidad.</p></div>
+    <div class="pieza"><div class="ico" style="background:#F4E2C6">🍰</div><h3>Gypsy cake</h3><p>Uno de los más pedidos en las reseñas.</p></div>
+    <div class="pieza"><div class="ico" style="background:#FBE3E8">🍬</div><h3>Dulces cubanos</h3><p>Surtido del día en vitrina.</p></div>
+  </div>
+</section>
+
+<section id="encargo">
+  <div class="encargo">
+    <h2>Encarga tu torta</h2>
+    <p class="intro">Llena esto y se abre WhatsApp con el pedido ya escrito.</p>
+    <label class="campo">Sabor
+      <select id="sabor"><option>Cake de coco cubano</option><option>Gypsy cake</option><option>Torta cubana (otro sabor, lo escribo)</option></select></label>
+    <label class="campo">¿Para cuántas personas?
+      <select id="tam"><option>Hasta 10</option><option>10 a 20</option><option>20 a 40</option><option>Más de 40</option></select></label>
+    <label class="campo">Fecha que la necesitas<input id="fecha" type="date"></label>
+    <label class="campo">Mensaje o detalle de la decoración<textarea id="nota" rows="2" placeholder="Ej. Feliz cumpleaños, Abuela"></textarea></label>
+    <div class="btns"><a class="btn wa" href="#" onclick="return encargar()">Enviar encargo por WhatsApp</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>Ven a vernos</h2>
+  <div class="horario">
+    <div class="caja">
+      <div class="dia"><span>Lunes a jueves</span><b>11:00 AM – 8:00 PM</b></div>
+      <div class="dia"><span>Viernes y sábado</span><b>11:00 AM – 9:00 PM</b></div>
+      <div class="dia"><span>Domingo</span><b>11:00 AM – 8:00 PM</b></div>
+    </div>
+    <div class="caja">
+      <b>104 Hialeah Dr</b><br>Hialeah, FL 33010<br>Horario según Google Maps (13-dic-2026)<br><br>
+      <a class="btn linea" href="https://www.google.com/maps/search/?api=1&query=104+Hialeah+Dr+Hialeah+FL+33010">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  Demo privada preparada para Ena's Secret Bake. No es su sitio oficial. Variante B: misma información con otra dirección visual.<br>
+  Datos de fuentes públicas consultadas el 13-dic-2026.
+</footer>
+<a class="flotante" href="#" onclick="return wa('Hola Ena\'s Secret Bake, quiero hacer un pedido.')">WhatsApp</a>
+<div id="toast"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',4200)}
+function wa(m){if(!WA_OK){toast('Demo: aquí irá el WhatsApp de Ena\'s. Mientras tanto, llama al (786) 512-0153.');return false}location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);return false}
+function encargar(){
+  const v=id=>document.getElementById(id).value;
+  return wa('Hola Ena\'s, quiero encargar una torta.\nSabor: '+v('sabor')+'\nPersonas: '+v('tam')+'\nFecha: '+(v('fecha')||'por definir')+'\nDetalle: '+(v('nota')||'-'));
+}
+</script>
+</body>
+</html>

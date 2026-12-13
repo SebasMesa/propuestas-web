@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>El Buen Paladar · Variante B · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap"></noscript>
+<style>
+
+:root{--hoja:#1B5E20;--platano:#FFE082;--crema:#FFFBEF;--coral:#B3402A;--tinta:#1E2A1F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Mulish,system-ui,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.6}
+a{color:inherit}
+header{background:var(--hoja) radial-gradient(ellipse at 110% -10%,#2E7D32 0 40%,transparent 41%),radial-gradient(ellipse at -10% 110%,#2E7D32 0 35%,transparent 36%);color:#fff;padding:30px 18px 36px}
+.marca{font-family:'Yeseva One',Georgia,serif;font-size:38px;line-height:1;color:var(--platano)}
+.marca small{display:block;font-family:Mulish,sans-serif;font-size:14px;letter-spacing:3px;color:#E8F5E9;margin-top:8px;font-weight:800}
+h1{font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;margin:20px 0 10px;max-width:600px}
+header p{max-width:500px;color:#E8F5E9}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:14px;font-weight:800;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid currentColor;background:transparent;cursor:pointer;color:inherit}
+.btn.pl{background:var(--platano);color:var(--tinta);border-color:var(--platano)}
+.btn.verde{background:var(--hoja);color:#fff;border-color:var(--hoja)}
+.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+section{padding:28px 18px;max-width:920px;margin:0 auto}
+h2{font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:30px;color:var(--hoja)}
+.nota{font-size:14px;color:#4a5a4b;margin:4px 0 16px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.cocina{border-radius:22px;padding:20px;background:#fff;border-top:8px solid var(--hoja)}
+.cocina.nica{border-top-color:var(--coral)}
+.cocina h3{font-family:'Yeseva One',serif;font-weight:400;font-size:22px}
+.cocina li{list-style:none;padding:10px 0;border-bottom:1px solid #EEE7D3;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cocina li:last-child{border:0}
+.ctl{display:flex;gap:6px;align-items:center}
+.ctl button{width:44px;height:44px;border-radius:12px;border:0;background:var(--platano);color:var(--tinta);font-size:20px;font-weight:800;cursor:pointer}
+.ctl output{min-width:22px;text-align:center;font-weight:800}
+.pie-orden{background:#fff;border-radius:22px;padding:18px;margin-top:14px;border:2px dashed var(--hoja)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info div{background:#fff;border-radius:18px;padding:18px}
+footer.pie{background:var(--tinta);color:#E3EDE0;text-align:center;padding:26px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:var(--platano)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+
+/* Variante B: azul y blanco, limpio y directo */
+:root{--hoja:#0F47AF;--platano:#FFFFFF;--crema:#F3F6FC;--coral:#0F47AF;--tinta:#0B1B3A}
+body{font-family:Poppins,system-ui,sans-serif}
+.marca,h1,h2,.cocina h3{font-family:Poppins,sans-serif;font-weight:800}
+header{background:#0F47AF;text-align:center}
+header .fila{justify-content:center}
+header p,h1{margin-left:auto;margin-right:auto}
+.marca small{color:#DCE6F8}
+.btn.pl{background:#fff;color:#0F47AF;border-color:#fff}
+.cocina{border-top:0;border:2px solid #0F47AF;border-radius:8px}
+.cocina.nica{border-color:#0F47AF;background:#E6EEFB}
+.ctl button{background:#0F47AF;color:#fff;border-radius:50%}
+.pie-orden{border:2px solid #0F47AF;border-radius:8px}
+.info div{border-radius:8px;border:2px solid #DCE6F8}
+footer.pie{background:#0B1B3A;color:#DCE6F8}
+footer.pie strong{color:#fff}
+.flota{background:#25D366;color:#073b1d;border-color:#073b1d}
+</style>
+</head>
+<body>
+<header>
+  <div class="marca">El Buen Paladar<small>SALVADOREÑO · NICARAGÜENSE · SAN ANTONIO</small></div>
+  <h1>Pupusas hechas al momento y carne asada nica en Potranco Rd</h1>
+  <p>Arma tu pedido con lo mejor de las dos cocinas y mándalo directo al restaurante, sin pasar por otra app.</p>
+  <p style="margin-top:12px;font-weight:800;color:var(--platano)">★ 4.5 en Google · 666 reseñas</p>
+  <div class="fila"><a class="btn pl" href="#pedido">Armar pedido</a><a class="btn" href="tel:+12107246475">Llamar</a></div>
+</header>
+<section id="pedido">
+  <h2>Dos cocinas, una mesa</h2>
+  <p class="nota">Platos que mencionan las reseñas públicas.</p>
+  <div class="dos">
+    <div class="cocina"><h3>Lo salvadoreño</h3><ul><li>Pupusas<span class="ctl"><button type="button" aria-label="Quitar Pupusas" onclick="c(0,-1)">−</button><output id="q0">0</output><button type="button" aria-label="Agregar Pupusas" onclick="c(0,1)">+</button></span></li><li>Tamales<span class="ctl"><button type="button" aria-label="Quitar Tamales" onclick="c(1,-1)">−</button><output id="q1">0</output><button type="button" aria-label="Agregar Tamales" onclick="c(1,1)">+</button></span></li></ul></div>
+    <div class="cocina nica"><h3>Lo nicaragüense</h3><ul><li>Plátanos<span class="ctl"><button type="button" aria-label="Quitar Plátanos" onclick="c(2,-1)">−</button><output id="q2">0</output><button type="button" aria-label="Agregar Plátanos" onclick="c(2,1)">+</button></span></li><li>Carne asada nica<span class="ctl"><button type="button" aria-label="Quitar Carne asada nica" onclick="c(3,-1)">−</button><output id="q3">0</output><button type="button" aria-label="Agregar Carne asada nica" onclick="c(3,1)">+</button></span></li></ul></div>
+  </div>
+  <div class="pie-orden"><p id="tot">Tu pedido está vacío.</p><div class="fila"><a class="btn verde" href="#" onclick="return enviar()">Enviar por WhatsApp</a></div></div>
+</section>
+<section>
+  <h2>Para quedarse</h2>
+  <p>Las reseñas hablan de cócteles y música salsa en el local.</p>
+</section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>15082 Potranco Rd Ste 101, San Antonio, TX 78245<br>Martes a sábado 7:30 AM – 8:00 PM · domingo y lunes 7:30 AM – 4:00 PM<br><small>Horario según Google Maps, 13-dic-2026.</small><br><a class="btn verde" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=15082+Potranco+Rd+Ste+101%2C+San+Antonio%2C+TX+78245">Cómo llegar</a></div>
+    <div><b>Facebook</b><br>Novedades en su página.<br><a class="btn verde" style="margin-top:10px" href="https://www.facebook.com/PupuseriaElBuenPaladar">Ver Facebook</a></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para El Buen Paladar. No es su sitio oficial. Variante B: misma información con otra dirección visual.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola El Buen Paladar, quiero hacer un pedido.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 210-724-6475.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+const IT=['pupusas','tamales','plátanos','carne asada nica'],Q=[0,0,0,0];
+function c(i,d){Q[i]=Math.max(0,Math.min(40,Q[i]+d));document.getElementById('q'+i).textContent=Q[i];const t=Q.reduce((a,b)=>a+b,0);document.getElementById('tot').textContent=t?'Llevas '+t+' en tu pedido.':'Tu pedido está vacío.'}
+function enviar(){const l=IT.map((x,i)=>Q[i]?Q[i]+' '+x:'').filter(Boolean);if(!l.length){toast('Agrega algo a tu pedido.');return false}return wa('Hola El Buen Paladar, quiero pedir: '+l.join(', ')+'.')}
+</script>
+</body>
+</html>

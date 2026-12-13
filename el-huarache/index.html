@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>El Huarache Mexican Grill · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Source+Sans+3:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Source+Sans+3:wght@400;600;700&display=swap"></noscript>
+<style>
+:root{--barro:#9C3D22;--oro:#D9A441;--jade:#1F7A73;--obsidiana:#1C1512;--cal:#F7EFE3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Source Sans 3',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--cal);color:var(--obsidiana);line-height:1.55}
+a{color:inherit}
+.greca{height:20px;background:
+ linear-gradient(90deg,var(--oro) 0 6px,transparent 6px 14px,var(--oro) 14px 20px) 0 0/20px 6px repeat-x,
+ linear-gradient(90deg,var(--oro) 0 6px,transparent 6px) 14px 7px/20px 6px repeat-x,
+ linear-gradient(90deg,transparent 0 6px,var(--oro) 6px 20px) 0 14px/20px 6px repeat-x,var(--obsidiana)}
+header{background:var(--obsidiana);color:#fff;padding:18px;text-align:center}
+.logo{font-family:Cinzel,'Trajan Pro',serif;font-weight:900;font-size:30px;letter-spacing:2px;line-height:1.05;color:var(--oro)}
+.logo small{display:block;font-size:13px;letter-spacing:5px;color:#fff;margin-top:6px;font-weight:700}
+.hero{background:var(--barro);color:#fff;padding:28px 18px;text-align:center}
+.hero h1{font-family:Cinzel,serif;font-weight:700;font-size:26px;line-height:1.2;max-width:600px;margin:0 auto}
+.hero p{max-width:520px;margin:12px auto 18px;color:#f6dccf}
+.btn{display:inline-block;padding:14px 18px;border-radius:4px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--oro);cursor:pointer}
+.btn.wa{background:#25D366;color:#063b1d;border-color:#25D366}
+.btn.oro{background:var(--oro);color:var(--obsidiana)}
+.btn.vacio{background:transparent;color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.semana{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:18px;max-width:960px;margin:0 auto}
+.dia{background:var(--obsidiana);color:#fff;border:2px solid var(--oro);padding:14px;text-align:center}
+.dia b{display:block;font-family:Cinzel,serif;color:var(--oro);font-size:16px}
+.dia small{font-size:12px;color:#cdbfae}
+section{padding:26px 18px;max-width:960px;margin:0 auto}
+h2{font-family:Cinzel,serif;font-weight:900;font-size:26px;text-align:center;color:var(--barro);letter-spacing:1px}
+.sub{text-align:center;font-size:14px;color:#6d5e52;margin:4px 0 18px}
+.carta{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.marco{background:#fff;border:2px solid var(--obsidiana);outline:4px solid var(--cal);box-shadow:0 0 0 6px var(--oro);padding:16px;margin:6px}
+.marco h3{font-family:Cinzel,serif;font-size:17px;color:var(--jade);margin-bottom:6px;letter-spacing:1px}
+.r{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #eadfcf}
+.r:last-child{border:0}
+.r b{white-space:nowrap}
+.r em{display:block;font-style:normal;font-size:13px;color:#6b5c50}
+.catering{background:var(--jade);color:#fff;padding:20px;margin-top:18px;text-align:center}
+.catering h3{font-family:Cinzel,serif;font-size:22px}
+.catering p{margin:6px 0 14px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#fff;padding:18px;border-left:6px solid var(--barro)}
+.card h3{font-family:Cinzel,serif;font-size:18px;margin-bottom:8px}
+.f{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #eadfcf}
+.f:last-child{border:0}
+.sello{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;background:var(--cal);border:1px solid var(--oro);padding:3px 10px}
+footer{background:var(--obsidiana);color:#cdbfae;text-align:center;padding:26px 18px 96px;font-size:14px}
+footer strong{display:block;color:var(--oro);margin-bottom:6px}
+.flotante{position:fixed;right:16px;bottom:16px;background:#25D366;color:#063b1d;border-radius:4px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:9}
+#toast{position:fixed;left:16px;right:16px;bottom:80px;background:var(--obsidiana);color:#fff;padding:14px;border-radius:6px;font-size:14px;display:none;z-index:10}
+@media(min-width:760px){.logo{font-size:46px}.hero h1{font-size:36px}}
+
+/* Ajustes de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="greca"></div>
+<header><div class="logo">El Huarache<small>MEXICAN GRILL · LITTLE NECK</small></div></header>
+
+<div class="hero">
+  <h1>Huaraches, birria y tacos al pastor hechos frente a ti</h1>
+  <p>Cocina mexicana fresca en Northern Blvd. Pide por WhatsApp y recoge en el local.</p>
+  <div class="btns">
+    <a class="btn wa" href="#" onclick="return wa('Hola El Huarache, quiero hacer un pedido.')">Pedir por WhatsApp</a>
+    <a class="btn vacio" href="tel:+13478368903">(347) 836-8903</a>
+  </div>
+</div>
+
+<div class="semana">
+  <div class="dia"><b>Almuerzo del día</b><small>Lun a vie, 12–3 PM · incluye sopa</small></div>
+  <div class="dia"><b>Especiales de fin de semana</b><small>Sábado y domingo</small></div>
+  <div class="dia"><b>Café helado $3</b><small>Cualquier tamaño</small></div>
+</div>
+
+<section>
+  <h2>La carta</h2>
+  <p class="sub">Precios de su tienda de pedidos en línea, consultados el 13-dic-2026; pueden variar en el local.</p>
+  <div class="carta">
+    <div class="marco"><h3>Tacos y huaraches</h3>
+      <div class="r"><span>Orden de 3 tacos<em>Al pastor, carnitas y más</em></span><b>$16.95</b></div>
+      <div class="r"><span>Huaraches</span><b>$9.50 – $20.95</b></div>
+      <div class="r"><span>Tortas</span><b>$16.95</b></div></div>
+    <div class="marco"><h3>De la casa</h3>
+      <div class="r"><span>Birria</span><b>$17.37 – $18.95</b></div>
+      <div class="r"><span>Mole</span><b>$22.95</b></div>
+      <div class="r"><span>Rib eye</span><b>$44.95</b></div></div>
+    <div class="marco"><h3>Bebidas y postres</h3>
+      <div class="r"><span>Café de olla</span><b>$2.00</b></div>
+      <div class="r"><span>Champurrado</span><b>$3.00</b></div>
+      <div class="r"><span>Flan</span><b>$6.75</b></div>
+      <div class="r"><span>Churros con helado</span><b>$10.50</b></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="info">
+    <div class="card"><h3>Horario</h3>
+      <div class="f"><span>Lunes a viernes</span><b>11:00 AM – 10:00 PM</b></div>
+      <div class="f"><span>Sábado</span><b>9:00 AM – 10:00 PM</b></div>
+      <div class="f"><span>Domingo</span><b>10:00 AM – 9:00 PM</b></div>
+      <small style="color:#7b6b5e">Horario según Google Maps (13-dic-2026).</small></div>
+    <div class="card"><h3>Dirección</h3>251-18 Northern Blvd<br>Little Neck, NY 11362<br><br>
+      <a class="btn oro" href="https://www.google.com/maps/search/?api=1&query=251-18+Northern+Blvd+Little+Neck+NY+11362">Cómo llegar</a>
+      <div><span class="sello">Negocio de dueños latinos</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  Demo privada preparada para El Huarache Mexican Grill. No es su sitio oficial.<br>
+  Datos de fuentes públicas consultadas el 13-dic-2026.
+</footer>
+<a class="flotante" href="#" onclick="return wa('Hola El Huarache, tengo una pregunta.')">WhatsApp</a>
+<div id="toast"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',4200)}
+function wa(m){if(!WA_OK){toast('Demo: aquí irá el WhatsApp de El Huarache. Mientras tanto, llama al (347) 836-8903.');return false}location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);return false}
+</script>
+</body>
+</html>

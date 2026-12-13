@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sazón Garifuna · Variante B · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;700&display=swap"></noscript>
+<style>
+:root{--sol:#F6C21B;--noche:#121212;--coco:#FFF8EC;--mar:#0E7C7B;--hoja:#3D7A2A;--texto:#1d1d1d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--coco);color:var(--texto);line-height:1.5}
+a{color:inherit}
+.bandera{display:flex;height:8px}.bandera i{flex:1}.bandera i:nth-child(1){background:var(--sol)}.bandera i:nth-child(2){background:#fff}.bandera i:nth-child(3){background:var(--noche)}
+header{background:var(--noche);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
+.logo{font-family:'Bebas Neue',Impact,sans-serif;font-size:28px;letter-spacing:1px;line-height:1}
+.logo span{color:var(--sol)}
+header a.tel{font-weight:800;text-decoration:none;color:var(--sol);font-size:15px}
+.hero{background:var(--noche);color:#fff;padding:36px 20px 56px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:180px;height:180px;border-radius:50%;background:var(--sol);opacity:.95;z-index:0}
+.hero .tag{display:inline-block;background:var(--mar);padding:4px 12px;border-radius:99px;font-size:13px;font-weight:700;margin-bottom:14px}
+.hero h1{font-family:'Bebas Neue',Impact,sans-serif;font-size:52px;line-height:.95;letter-spacing:1px;max-width:560px;position:relative;z-index:1}
+.hero h1 em{color:var(--sol);font-style:normal}
+.hero p{margin:14px 0 22px;max-width:480px;color:#e9e4d8;position:relative;z-index:1}
+.btns{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 20px;border-radius:14px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn.wa{background:#25D366;color:#06351b}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+section{padding:40px 20px;max-width:960px;margin:0 auto}
+h2{font-family:'Bebas Neue',Impact,sans-serif;font-size:38px;letter-spacing:1px;line-height:1;margin-bottom:6px}
+.sub{color:#5b5548;margin-bottom:20px}
+.aviso{background:#fff;border-left:6px solid var(--sol);padding:14px 16px;border-radius:10px;margin-bottom:22px;font-size:15px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.cat{background:#fff;border-radius:18px;padding:18px;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.cat h3{font-size:18px;color:var(--mar);margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
+.cat label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed #e7dfcc;cursor:pointer}
+.cat label:last-child{border-bottom:0}
+.cat input{margin-top:5px;width:18px;height:18px;accent-color:var(--mar)}
+.cat small{display:block;color:#6d6656}
+.domingo{background:var(--sol);border-radius:18px;padding:18px;margin-top:14px}
+.domingo b{font-size:18px}
+.pedido{background:var(--mar);color:#fff;border-radius:22px;padding:22px;margin-top:22px}
+.pedido h3{font-family:'Bebas Neue',Impact,sans-serif;font-size:30px;letter-spacing:1px}
+.pedido label{display:block}.pedido input,.pedido select{display:block;width:100%;min-height:46px;padding:12px;border-radius:10px;border:0;margin:6px 0 12px;font-size:16px;font-family:inherit;background:#fff;color:#111}
+.pedido .resumen{background:rgba(255,255,255,.12);border-radius:12px;padding:10px 12px;margin:8px 0 14px;font-size:14px;min-height:42px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#fff;border-radius:18px;padding:20px}
+.card table{width:100%;border-collapse:collapse;font-size:15px}
+.card td{padding:6px 0;border-bottom:1px solid #f0e9d8}
+.card td:last-child{text-align:right;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{background:var(--coco);border:1px solid #e3d9c0;border-radius:99px;padding:4px 10px;font-size:13px}
+footer{background:var(--noche);color:#cfc8b8;padding:26px 20px 90px;text-align:center;font-size:14px}
+footer strong{color:var(--sol);display:block;font-size:15px;margin-bottom:6px}
+.flotante{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#06351b;border-radius:99px;padding:14px 18px;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#toast{position:fixed;left:16px;right:16px;bottom:80px;background:var(--noche);color:#fff;padding:14px;border-radius:12px;font-size:14px;display:none;z-index:10}
+@media(min-width:760px){.hero{padding:60px 40px 80px}.hero h1{font-size:76px}.hero:after{width:340px;height:340px;right:-90px;top:-120px}}
+
+/* Ajustes de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Variante B: Caribe editorial, claro */
+:root{--sol:#F6C21B;--noche:#0E5E5D;--coco:#F3FAF8;--mar:#0E5E5D;--texto:#0F2A2A}
+body{font-family:'DM Sans',system-ui,sans-serif}
+.bandera{display:none}
+header{background:#fff;color:var(--texto);border-bottom:2px solid var(--mar)}
+.logo,.hero h1,h2,.pedido h3{font-family:'DM Serif Display',Georgia,serif;letter-spacing:0}
+.logo span{color:var(--mar)}
+header a.tel{color:var(--mar)}
+.hero{background:#fff;color:var(--texto);text-align:left;border-bottom:0}
+.hero:after{background:#BFE3DC;opacity:1;border-radius:46% 54% 60% 40%}
+.hero .tag{background:var(--sol);color:#1d1d1d}
+.hero h1{font-size:44px;line-height:1.05}
+.hero h1 em{color:var(--mar);font-style:italic}
+.hero p{color:#2F4A48}
+.btn{border-radius:4px}
+.btn.out{color:var(--mar);border-color:var(--mar)}
+.cat,.card{border:1px solid #CFE3DF;box-shadow:none;border-radius:6px}
+.domingo{border-radius:6px}
+.pedido{border-radius:6px}
+footer{background:var(--mar);color:#DDF0EC}
+footer strong{color:#fff}
+@media(min-width:760px){.hero h1{font-size:60px}}
+</style>
+</head>
+<body>
+<div class="bandera"><i></i><i></i><i></i></div>
+<header>
+  <div class="logo">Sazón <span>Garifuna</span></div>
+  <a class="tel" href="tel:+18329781547">(832) 978-1547</a>
+</header>
+
+<div class="hero">
+  <span class="tag">Food truck · Houston, TX</span>
+  <h1>Comida hondureña con <em>sazón garífuna</em></h1>
+  <p>Pollo con tajadas, pescado frito, mariscos al ajillo y baleadas. Arma tu pedido aquí y envíalo directo por WhatsApp: llega escrito y no se pierde.</p>
+  <div class="btns">
+    <a class="btn wa" href="#pedido">Armar mi pedido</a>
+    <a class="btn out" href="tel:+18329781547">Llamar</a>
+  </div>
+</div>
+
+<section id="menu">
+  <h2>El menú</h2>
+  <p class="sub">Marca lo que quieres y abajo te queda listo el mensaje.</p>
+  <div class="aviso"><b>Precios:</b> en esta propuesta quedan en blanco hasta que el negocio comparta su lista actual.</div>
+  <div class="menu">
+    <div class="cat"><h3>Platos fuertes</h3>
+      <label><input type="checkbox" value="Pollo con tajadas"><span>Pollo con tajadas<small>El más pedido por los clientes</small></span></label>
+      <label><input type="checkbox" value="Chuleta de cerdo con plátano frito"><span>Chuleta de cerdo con plátano frito</span></label>
+      <label><input type="checkbox" value="Baleada especial"><span>Baleadas especiales</span></label>
+    </div>
+    <div class="cat"><h3>Del mar</h3>
+      <label><input type="checkbox" value="Pescado frito"><span>Pescado frito</span></label>
+      <label><input type="checkbox" value="Pescado al ajillo"><span>Pescado al ajillo</span></label>
+      <label><input type="checkbox" value="Camarones al ajillo"><span>Camarones al ajillo</span></label>
+      <label><input type="checkbox" value="Mixto de camarón y caracol al ajillo"><span>Mixto de camarón y caracol al ajillo</span></label>
+      <label><input type="checkbox" value="Pastelitos de pescado"><span>Pastelitos de pescado</span></label>
+    </div>
+    <div class="cat"><h3>Desayunos y bebidas</h3>
+      <label><input type="checkbox" value="Desayuno hondureño"><span>Desayunos típicos</span></label>
+      <label><input type="checkbox" value="Horchata"><span>Horchata</span></label>
+    </div>
+  </div>
+  <div class="domingo"><b>Solo los domingos: Machuca (hudutu)</b><br>Sopa de mariscos en caldo de coco con plátano machacado. <label style="display:inline-flex;gap:6px;align-items:center;margin-top:6px;font-weight:700"><input type="checkbox" value="Machuca (domingo)"> Lo quiero</label></div>
+
+  <div class="pedido" id="pedido">
+    <h3>Tu pedido para recoger</h3>
+    <div class="resumen" id="resumen">Aún no has marcado platos.</div>
+    <label>Tu nombre<input id="nombre" placeholder="Ej. María"></label>
+    <label>¿A qué hora pasas?<select id="hora"><option>Lo antes posible</option><option>En 30 minutos</option><option>En 1 hora</option><option>Más tarde (lo escribo en el chat)</option></select></label>
+    <a class="btn wa" href="#" onclick="return enviar()">Enviar pedido por WhatsApp</a>
+  </div>
+</section>
+
+<section>
+  <h2>Horario y ubicación</h2>
+  <div class="info">
+    <div class="card">
+      <table>
+        <tr><td>Lunes a viernes</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Sábado</td><td>8:30 AM – 10:00 PM</td></tr>
+        <tr><td>Domingo</td><td>9:00 AM – 10:00 PM</td></tr>
+      </table>
+      <p style="font-size:13px;color:#5b5548;margin-top:8px">Horario según Google Maps (13-dic-2026).</p>
+    </div>
+    <div class="card">
+      <b>8700 S Braeswood Blvd</b><br>Houston, TX 77031<br><br>
+      <a class="btn out" style="color:var(--noche);border-color:var(--noche);padding:10px 16px" href="https://www.google.com/maps/search/?api=1&query=8700+S+Braeswood+Blvd+Houston+TX+77031">Cómo llegar</a>
+      <div class="chips"><span>Para llevar</span><span>Recogida rápida</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  Demo privada preparada para Sazón Garifuna. No es su sitio oficial. Variante B: misma información con otra dirección visual.<br>
+  Datos de fuentes públicas consultadas el 13-dic-2026.
+</footer>
+
+<a class="flotante" href="#" onclick="return wa('Hola Sazón Garifuna, quiero hacer un pedido.')">WhatsApp</a>
+<div id="toast"></div>
+
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',4200)}
+function wa(msg){
+  if(!WA_OK){toast('Demo: aquí irá el WhatsApp del negocio. Mientras tanto, llama al (832) 978-1547.');return false}
+  location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);return false;
+}
+const checks=[...document.querySelectorAll('input[type=checkbox]')];
+function marcados(){return checks.filter(c=>c.checked).map(c=>c.value)}
+checks.forEach(c=>c.addEventListener('change',()=>{const m=marcados();document.getElementById('resumen').textContent=m.length?m.join(' · '):'Aún no has marcado platos.'}));
+function enviar(){
+  const m=marcados();if(!m.length){toast('Marca al menos un plato del menú.');return false}
+  const n=document.getElementById('nombre').value||'(sin nombre)';
+  return wa('Hola Sazón Garifuna, soy '+n+'. Quiero pedir para recoger:\n- '+m.join('\n- ')+'\nHora: '+document.getElementById('hora').value);
+}
+</script>
+</body>
+</html>

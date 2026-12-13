@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La Roca Bakery (panadería y pastelería) · Propuesta de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@500;700&display=swap"></noscript>
+<style>
+
+:root{--rosa:#F9D9E0;--rosa2:#F3B6C4;--choco:#3B2116;--crema:#FFF8F1;--cereza:#A3123A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Quicksand,system-ui,sans-serif;background:var(--crema);color:var(--choco);line-height:1.6}
+a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;flex-wrap:wrap;gap:8px}
+nav b{font-family:'Playfair Display',Georgia,serif;font-size:22px}
+nav a{font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--cereza)}
+.hero{text-align:center;padding:18px 18px 34px;background:linear-gradient(180deg,var(--crema),var(--rosa))}
+.pastel{width:200px;margin:8px auto 20px}
+.piso{height:34px;border-radius:12px 12px 6px 6px;margin:0 auto;background:var(--choco);position:relative}
+.piso:after{content:"";position:absolute;left:0;right:0;top:0;height:12px;border-radius:12px 12px 0 0;background:repeating-radial-gradient(circle at 10px -2px,#fff 0 9px,transparent 9px 20px)}
+.p1{width:44%}.p2{width:70%;margin-top:4px}.p3{width:100%;margin-top:4px}
+.vela{width:8px;height:26px;background:var(--cereza);margin:0 auto;border-radius:3px}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:36px;line-height:1.15;max-width:640px;margin:0 auto}
+.hero p{max-width:520px;margin:12px auto 18px}
+.sello{display:inline-block;font-size:14px;font-weight:700;background:#fff;border-radius:99px;padding:6px 14px;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:99px;font-weight:700;text-decoration:none;font-family:inherit;font-size:16px;border:2px solid var(--choco);background:#fff;color:var(--choco);cursor:pointer}
+.btn.choco{background:var(--choco);color:#fff}
+.fila{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+section{padding:30px 18px;max-width:900px;margin:0 auto}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:30px;text-align:center}
+.sub{text-align:center;font-size:14px;margin:6px 0 18px;color:#6a4a3d}
+form{background:#fff;border-radius:24px;padding:20px;box-shadow:0 10px 30px rgba(59,33,22,.10);display:grid;gap:14px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+select,input{font:inherit;padding:12px;border-radius:12px;border:2px solid var(--rosa2);background:var(--crema);color:var(--choco);width:100%}
+.ocasion{display:flex;flex-wrap:wrap;gap:8px}
+.ocasion label{display:block}
+.ocasion input{position:absolute;opacity:0;width:1px}
+.ocasion span{display:inline-block;padding:10px 14px;border-radius:99px;border:2px solid var(--rosa2);font-weight:700;cursor:pointer}
+.ocasion input:checked+span{background:var(--choco);color:#fff;border-color:var(--choco)}
+.ocasion input:focus-visible+span{outline:3px solid var(--cereza);outline-offset:2px}
+.sabores{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.sabor{background:var(--rosa);border-radius:20px;padding:18px}
+.sabor h3{font-family:'Playfair Display',serif;font-size:20px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.info div{background:#fff;border-radius:20px;padding:18px;border:2px solid var(--rosa2)}
+footer.pie{background:var(--choco);color:#F6E6DD;text-align:center;padding:28px 18px 100px;font-size:14px;display:grid;gap:4px}
+footer.pie strong{color:#fff;font-family:'Playfair Display',serif;font-size:17px}
+.flota{position:fixed;right:16px;bottom:16px;z-index:9;background:#25D366;color:#073b1d;border-color:#073b1d}
+
+
+/* Reglas de la auditoría 1B */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+img,svg,video{max-width:100%;height:auto}
+.btn,button,a.btn{min-height:44px}
+@media(max-width:400px){h1{font-size:clamp(30px,10vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toast{position:fixed;left:16px;right:16px;bottom:84px;max-width:520px;margin:0 auto;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;display:none;z-index:50}
+
+</style>
+</head>
+<body>
+<nav><b>La Roca</b><a href="#encargo">Encargar un pastel</a></nav>
+<header class="hero">
+  <div class="pastel" aria-hidden="true"><div class="vela"></div><div class="piso p1"></div><div class="piso p2"></div><div class="piso p3"></div></div>
+  <span class="sello">★ 4.7 en Google · 281 reseñas</span>
+  <h1>Pasteles para tu fiesta, pedidos sin perderse en los mensajes</h1>
+  <p>Elige la ocasión, el tamaño y la fecha. Tu pedido llega a La Roca con todos los datos listos.</p>
+  <div class="fila"><a class="btn choco" href="#encargo">Pedir mi pastel</a><a class="btn" href="tel:+12142382056">Llamar</a></div>
+</header>
+<section id="encargo">
+  <h2>Tu pastel en tres pasos</h2>
+  <form onsubmit="return enviar(event)">
+    <div><b>1. ¿Para qué ocasión?</b>
+      <div class="ocasion" role="radiogroup" aria-label="Ocasión">
+        <label><input type="radio" name="oc" value="cumpleaños" checked><span>Cumpleaños</span></label>
+        <label><input type="radio" name="oc" value="quinceañera"><span>Quinceañera</span></label>
+        <label><input type="radio" name="oc" value="boda"><span>Boda</span></label>
+        <label><input type="radio" name="oc" value="bautizo"><span>Bautizo</span></label>
+        <label><input type="radio" name="oc" value="otra ocasión"><span>Otra</span></label>
+      </div></div>
+    <label>2. ¿Para cuántas personas?<select id="pers"><option>10 a 20</option><option>20 a 40</option><option>40 a 80</option><option>Más de 80</option></select></label>
+    <label>3. ¿Para qué fecha?<input type="date" id="fecha" required></label>
+    <label>Sabor o idea (opcional)<input id="idea" placeholder="Ej.: tres leches con fresas"></label>
+    <button class="btn choco" type="submit">Enviar pedido por WhatsApp</button>
+  </form>
+</section>
+<section>
+  <h2>De la vitrina</h2>
+  <p class="sub">Lo que mencionan sus clientes en reseñas públicas.</p>
+  <div class="sabores">
+    <div class="sabor"><h3>Pasteles personalizados</h3>Diseños para cada fiesta, hechos por encargo.</div>
+    <div class="sabor"><h3>Tres leches</h3>De los más mencionados en sus reseñas.</div>
+    <div class="sabor"><h3>Pan y repostería</h3>Pan dulce que mencionan sus reseñas.</div>
+  </div>
+</section>
+<section>
+  <div class="info">
+    <div><b>Dirección</b><br>3812 W Clarendon Dr, Dallas, TX 75211<br>Lun 7:30 AM – 6:00 PM · Mar a vie 7:30 AM – 6:30 PM · Sáb 8:00 AM – 5:30 PM · Dom 8:00 AM – 3:00 PM<br><small>Horario según Google Maps, 13-dic-2026.</small><br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=3812+W+Clarendon+Dr%2C+Dallas%2C+TX+75211">Cómo llegar</a></div>
+    <div><b>Síguenos</b><br>Fotos de pasteles en su página de Facebook.<br><a class="btn" style="margin-top:10px" href="https://www.facebook.com/pastelerialaroca">Ver Facebook</a></div>
+  </div>
+</section>
+<footer class="pie">
+  <strong>Propuesta de diseño — Sebas Mesa</strong>
+  <span>Demo privada preparada para La Roca Bakery (panadería y pastelería). No es su sitio oficial.</span>
+  <small>Datos de fuentes públicas (Google Maps, 13-dic-2026).</small>
+</footer>
+<a class="btn flota" href="#" onclick="return wa('Hola La Roca, quiero cotizar un pastel.')">WhatsApp</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Número de WhatsApp del negocio (solo dígitos, con código de país).
+// Vacío: no hay un WhatsApp público confirmado; el botón muestra el teléfono de Google Maps.
+const WA = "";
+const WA_OK = /^1\d{10}$/.test(WA); // si el número no tiene ese formato, el botón muestra el aviso y el teléfono
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>e.style.display='none',5000)}
+function wa(msg){
+  if(!WA_OK){toast('Por ahora puedes pedir por teléfono: llama al 214-238-2056.');return false}
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');return false;
+}
+function enviar(e){e.preventDefault();const oc=document.querySelector('input[name=oc]:checked').value,pe=document.getElementById('pers').value,f=document.getElementById('fecha').value,i=document.getElementById('idea').value.trim();
+if(!f){toast('Elige la fecha de tu fiesta.');return false}
+return wa('Hola La Roca, quiero un pastel de '+oc+' para '+pe+' personas, para el '+f+'.'+(i?' Idea: '+i+'.':''))}
+</script>
+</body>
+</html>
